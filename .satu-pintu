@@ -1,0 +1,5 @@
+# Didaftarkan ke Podman + Caddy oleh bin/satu-pintu.
+# Port 3000 hanya didengar di dalam inlis-net; tidak ada port host yang dibuka.
+port=3000
+akses=subdomain
+domain=nemesis.dinarpuspurbalingga.my.id

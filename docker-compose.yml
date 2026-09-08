@@ -4,21 +4,39 @@ services:
     container_name: nemesis
     user: "1000:1000"
     ports:
-      - "3000:3000"
+      - "127.0.0.1:3000:3000" # Bind only to localhost for high security
+    env_file:
+      - .env
     environment:
-      # Adjust the environment, port, CORS, database path, and dataset directory as needed
-      # Default configuration (can be overridden by .env file)
       - NODE_ENV=production
       - PORT=3000
-      - CORS_ORIGIN=*
+      - CORS_ORIGIN=https://nemesis.dinarpuspurbalingga.my.id,https://assai.id
       - SQLITE_PATH=data/dashboard.sqlite
       - AUDIT_DATASET_DIR=dataset
       - GEO_ROOT_PATH=seed/geo
     volumes:
-      # Map the data folder (SQLite DB) to persist data
-      - ./data:/app/data
-      # Map the dataset folder to allow dynamic database compilation
-      - ./dataset:/app/dataset
-      # Map the logs folder to persist rotating logs outside the container
-      - ./logs:/app/logs
+      - ./data:/app/data:Z
+      - ./dataset:/app/dataset:Z
+      - ./logs:/app/logs:Z
     restart: unless-stopped
+
+  cloudflared:
+    image: docker.io/cloudflare/cloudflared:latest
+    container_name: cloudflared
+    volumes:
+      - ./tunnel:/home/nonroot/.cloudflared:Z
+    command: tunnel --protocol http2 --config /home/nonroot/.cloudflared/config.yml run
+    depends_on:
+      - nemesis
+    restart: unless-stopped
+    # cloudflared harus ikut inlis-net: ingress dinarpuspurbalingga.my.id dan
+    # dinarpus.purbalinggakab.go.id menunjuk ke inlis-proxy, yang hidup di
+    # network itu. Tanpa baris ini nama "inlis-proxy" tidak resolve dan kedua
+    # domain balas 502 walau tunnel-nya sendiri sehat.
+    networks:
+      - default
+      - inlis-net
+
+networks:
+  inlis-net:
+    external: true

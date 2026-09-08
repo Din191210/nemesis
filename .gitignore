@@ -6,6 +6,10 @@ node_modules/
 .env.*
 !.env.example
 
+# Kredensial Cloudflare Tunnel: berisi kunci privat tunnel dan cert akun.
+# Siapa pun yang memegangnya bisa menyamar sebagai origin domain ini.
+tunnel/
+
 # Build output
 dist/
 dist-ssr/

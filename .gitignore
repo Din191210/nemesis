@@ -8,7 +8,13 @@ node_modules/
 
 # Kredensial Cloudflare Tunnel: berisi kunci privat tunnel dan cert akun.
 # Siapa pun yang memegangnya bisa menyamar sebagai origin domain ini.
-tunnel/
+# Pola harus `tunnel/*`, bukan `tunnel/`: git tidak menelusuri isi direktori
+# yang seluruhnya dikecualikan, sehingga pengecualian di bawah tidak berlaku.
+tunnel/*
+# config.yml dikecualikan: ia peta routing tiap domain, bukan rahasia, dan
+# justru bagian yang paling perlu riwayat -- satu baris salah di sini membuat
+# seluruh domain balas 502.
+!tunnel/config.yml
 
 # Build output
 dist/

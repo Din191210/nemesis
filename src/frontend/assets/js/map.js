@@ -14,6 +14,8 @@ window['AuditMap'] = (() => {
   let _isProvinceView = false;
   let _onAreaClick = null;
   let _getPopupHtml = null;
+  let lastGeo = null;
+  let lastFeatureStyle = null;
 
   function getFeatureAreaKey(props) {
     return _isProvinceView ? props.provinceKey : props.regionKey;
@@ -77,6 +79,21 @@ window['AuditMap'] = (() => {
 
   function ensureMap(container) {
     if (map) return;
+
+    const localStyle = {
+      version: 8,
+      sources: {},
+      layers: [
+        {
+          id: 'background',
+          type: 'background',
+          paint: {
+            'background-color': '#111d35'
+          }
+        }
+      ]
+    };
+
     map = new maplibregl.Map({
       container,
       center: [118, -2.5],
@@ -84,6 +101,25 @@ window['AuditMap'] = (() => {
       minZoom: 4,
       maxZoom: 12,
       style: 'https://basemaps.cartocdn.com/gl/dark-matter-gl-style/style.json',
+    });
+
+    // Detect loading error to switch to local fallback style
+    map.on('error', (e) => {
+      const msg = e?.error?.message || '';
+      if (msg.includes('Failed to fetch') || msg.includes('Failed to load') || msg.includes('style') || msg.includes('status 404')) {
+        console.warn('Failed to load online map style, falling back to local offline style...');
+        map.setStyle(localStyle);
+      }
+    });
+
+    // Re-add sources and layers when style loads (e.g. after fallback)
+    map.on('style.load', () => {
+      if (!map.getSource(SOURCE)) {
+        addLayers();
+        if (lastGeo && lastFeatureStyle) {
+          map.getSource(SOURCE).setData(buildStyledGeo(lastGeo, lastFeatureStyle));
+        }
+      }
     });
   }
 
@@ -209,6 +245,9 @@ window['AuditMap'] = (() => {
     _onAreaClick = options.onAreaClick;
     _getPopupHtml = options.getPopupHtml;
 
+    lastGeo = geo;
+    lastFeatureStyle = options.getFeatureStyle;
+
     ensureMap(container);
 
     const apply = () => {
@@ -231,8 +270,12 @@ window['AuditMap'] = (() => {
         }
       }
 
+      map.resize();
+
       if (onReady) onReady();
     };
+
+    map.resize();
 
     if (map.isStyleLoaded()) {
       apply();
@@ -242,6 +285,8 @@ window['AuditMap'] = (() => {
   }
 
   function refresh(geo, getFeatureStyle) {
+    lastGeo = geo;
+    lastFeatureStyle = getFeatureStyle;
     if (!map?.getSource(SOURCE)) return;
     clearHover();
     map.getSource(SOURCE).setData(buildStyledGeo(geo, getFeatureStyle));

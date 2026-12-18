@@ -103,3 +103,71 @@ export function fetchOwnerPackages(
   const qs = buildQs({ ...params, ownerType, ownerName });
   return fetchJson<PackagesResponse>(`/owners/packages?${qs}`);
 }
+
+// ── Forensic and SPSE Realization APIs ───────────────────────────────────────
+
+export interface SpseExecutionRow {
+  id: string;
+  sirup_id: number | null;
+  region_key: string;
+  execution_type: string;
+  package_name: string;
+  nilai_pagu: number | null;
+  nilai_hps: number | null;
+  nilai_kontrak: number | null;
+  pemenang_nama: string | null;
+  pemenang_npwp: string | null;
+  status_eksekusi: string | null;
+  tahun_anggaran: number;
+  satker_name: string | null;
+  blacklist_hit: number;
+  last_synced: string;
+}
+
+export interface SpseExecutionsResponse {
+  items: SpseExecutionRow[];
+  pagination: PaginationMeta;
+}
+
+export function fetchRegionExecutions(
+  regionKey: string,
+  params: { page: number; pageSize: number; executionType?: string }
+): Promise<SpseExecutionsResponse> {
+  const qs = buildQs({ ...params });
+  return fetchJson<SpseExecutionsResponse>(`/forensic/region/${encodeURIComponent(regionKey)}/executions?${qs}`);
+}
+
+export interface ForensicAlertRow {
+  id: string;
+  alert_type: string;
+  severity: 'CRITICAL' | 'HIGH' | 'MEDIUM' | 'LOW';
+  region_key: string;
+  package_id: string | null;
+  execution_id: string | null;
+  entity_name: string | null;
+  entity_npwp: string | null;
+  title: string;
+  description: string;
+  evidence: string; // JSON string
+  nilai_potensi: number | null;
+  package_count: number;
+  created_at: string;
+  updated_at: string;
+}
+
+export interface ForensicAlertsResponse {
+  items: ForensicAlertRow[];
+  pagination: PaginationMeta;
+}
+
+export function fetchForensicAlerts(params: {
+  regionKey?: string;
+  alertType?: string;
+  severity?: string;
+  page: number;
+  pageSize: number;
+}): Promise<ForensicAlertsResponse> {
+  const qs = buildQs({ ...params });
+  return fetchJson<ForensicAlertsResponse>(`/forensic/alerts?${qs}`);
+}
+

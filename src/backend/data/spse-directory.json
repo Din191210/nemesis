@@ -1,0 +1,3002 @@
+[
+  {
+    "region_key": "acehbarat",
+    "spse_url": "https://spse.inaproc.id/acehbaratkab",
+    "agency_name": "Kab. ACEH BARAT",
+    "is_active": true
+  },
+  {
+    "region_key": "acehbaratdaya",
+    "spse_url": "https://spse.inaproc.id/acehbaratdayakab",
+    "agency_name": "Kab. ACEH BARAT DAYA",
+    "is_active": true
+  },
+  {
+    "region_key": "acehbesar",
+    "spse_url": "https://spse.inaproc.id/acehbesarkab",
+    "agency_name": "Kab. ACEH BESAR",
+    "is_active": true
+  },
+  {
+    "region_key": "acehjaya",
+    "spse_url": "https://spse.inaproc.id/acehjayakab",
+    "agency_name": "Kab. ACEH JAYA",
+    "is_active": true
+  },
+  {
+    "region_key": "acehselatan",
+    "spse_url": "https://spse.inaproc.id/acehselatankab",
+    "agency_name": "Kab. ACEH SELATAN",
+    "is_active": true
+  },
+  {
+    "region_key": "acehsingkil",
+    "spse_url": "https://spse.inaproc.id/acehsingkilkab",
+    "agency_name": "Kab. ACEH SINGKIL",
+    "is_active": true
+  },
+  {
+    "region_key": "acehtamiang",
+    "spse_url": "https://spse.inaproc.id/acehtamiangkab",
+    "agency_name": "Kab. ACEH TAMIANG",
+    "is_active": true
+  },
+  {
+    "region_key": "acehtengah",
+    "spse_url": "https://spse.inaproc.id/acehtengahkab",
+    "agency_name": "Kab. ACEH TENGAH",
+    "is_active": true
+  },
+  {
+    "region_key": "acehtenggara",
+    "spse_url": "https://spse.inaproc.id/acehtenggarakab",
+    "agency_name": "Kab. ACEH TENGGARA",
+    "is_active": true
+  },
+  {
+    "region_key": "acehtimur",
+    "spse_url": "https://spse.inaproc.id/acehtimurkab",
+    "agency_name": "Kab. ACEH TIMUR",
+    "is_active": true
+  },
+  {
+    "region_key": "acehutara",
+    "spse_url": "https://spse.inaproc.id/acehutarakab",
+    "agency_name": "Kab. ACEH UTARA",
+    "is_active": true
+  },
+  {
+    "region_key": "benermeriah",
+    "spse_url": "https://spse.inaproc.id/benermeriahkab",
+    "agency_name": "Kab. BENER MERIAH",
+    "is_active": true
+  },
+  {
+    "region_key": "bireuen",
+    "spse_url": "https://spse.inaproc.id/bireuenkab",
+    "agency_name": "Kab. BIREUEN",
+    "is_active": true
+  },
+  {
+    "region_key": "gayolues",
+    "spse_url": "https://spse.inaproc.id/gayolueskab",
+    "agency_name": "Kab. GAYO LUES",
+    "is_active": true
+  },
+  {
+    "region_key": "naganraya",
+    "spse_url": "https://spse.inaproc.id/naganrayakab",
+    "agency_name": "Kab. NAGAN RAYA",
+    "is_active": true
+  },
+  {
+    "region_key": "pidie",
+    "spse_url": "https://spse.inaproc.id/pidiekab",
+    "agency_name": "Kab. PIDIE",
+    "is_active": true
+  },
+  {
+    "region_key": "pidiejaya",
+    "spse_url": "https://spse.inaproc.id/pidiejayakab",
+    "agency_name": "Kab. PIDIE JAYA",
+    "is_active": true
+  },
+  {
+    "region_key": "simeulue",
+    "spse_url": "https://spse.inaproc.id/simeuluekab",
+    "agency_name": "Kab. SIMEULUE",
+    "is_active": true
+  },
+  {
+    "region_key": "bandaaceh",
+    "spse_url": "https://spse.inaproc.id/bandaacehkota",
+    "agency_name": "Kota BANDA ACEH",
+    "is_active": true
+  },
+  {
+    "region_key": "langsa",
+    "spse_url": "https://spse.inaproc.id/langsakota",
+    "agency_name": "Kota LANGSA",
+    "is_active": true
+  },
+  {
+    "region_key": "lhokseumawe",
+    "spse_url": "https://spse.inaproc.id/lhokseumawekota",
+    "agency_name": "Kota LHOKSEUMAWE",
+    "is_active": true
+  },
+  {
+    "region_key": "sabang",
+    "spse_url": "https://spse.inaproc.id/sabangkota",
+    "agency_name": "Kota SABANG",
+    "is_active": true
+  },
+  {
+    "region_key": "subulussalam",
+    "spse_url": "https://spse.inaproc.id/subulussalamkota",
+    "agency_name": "Kota SUBULUSSALAM",
+    "is_active": true
+  },
+  {
+    "region_key": "badung",
+    "spse_url": "https://spse.inaproc.id/badungkab",
+    "agency_name": "Kab. BADUNG",
+    "is_active": true
+  },
+  {
+    "region_key": "bangli",
+    "spse_url": "https://spse.inaproc.id/banglikab",
+    "agency_name": "Kab. BANGLI",
+    "is_active": true
+  },
+  {
+    "region_key": "buleleng",
+    "spse_url": "https://spse.inaproc.id/bulelengkab",
+    "agency_name": "Kab. BULELENG",
+    "is_active": true
+  },
+  {
+    "region_key": "gianyar",
+    "spse_url": "https://spse.inaproc.id/gianyarkab",
+    "agency_name": "Kab. GIANYAR",
+    "is_active": true
+  },
+  {
+    "region_key": "jembrana",
+    "spse_url": "https://spse.inaproc.id/jembranakab",
+    "agency_name": "Kab. JEMBRANA",
+    "is_active": true
+  },
+  {
+    "region_key": "karangasem",
+    "spse_url": "https://spse.inaproc.id/karangasemkab",
+    "agency_name": "Kab. KARANGASEM",
+    "is_active": true
+  },
+  {
+    "region_key": "klungkung",
+    "spse_url": "https://spse.inaproc.id/klungkungkab",
+    "agency_name": "Kab. KLUNGKUNG",
+    "is_active": true
+  },
+  {
+    "region_key": "tabanan",
+    "spse_url": "https://spse.inaproc.id/tabanankab",
+    "agency_name": "Kab. TABANAN",
+    "is_active": true
+  },
+  {
+    "region_key": "denpasar",
+    "spse_url": "https://spse.inaproc.id/denpasarkota",
+    "agency_name": "Kota DENPASAR",
+    "is_active": true
+  },
+  {
+    "region_key": "lebak",
+    "spse_url": "https://spse.inaproc.id/lebakkab",
+    "agency_name": "Kab. LEBAK",
+    "is_active": true
+  },
+  {
+    "region_key": "pandeglang",
+    "spse_url": "https://spse.inaproc.id/pandeglangkab",
+    "agency_name": "Kab. PANDEGLANG",
+    "is_active": true
+  },
+  {
+    "region_key": "serang",
+    "spse_url": "https://spse.inaproc.id/serangkab",
+    "agency_name": "Kab. SERANG",
+    "is_active": true
+  },
+  {
+    "region_key": "tangerang",
+    "spse_url": "https://spse.inaproc.id/tangerangkab",
+    "agency_name": "Kab. TANGERANG",
+    "is_active": true
+  },
+  {
+    "region_key": "cilegon",
+    "spse_url": "https://spse.inaproc.id/cilegonkota",
+    "agency_name": "Kota CILEGON",
+    "is_active": true
+  },
+  {
+    "region_key": "serang",
+    "spse_url": "https://spse.inaproc.id/serangkota",
+    "agency_name": "Kota SERANG",
+    "is_active": true
+  },
+  {
+    "region_key": "tangerang",
+    "spse_url": "https://spse.inaproc.id/tangerangkota",
+    "agency_name": "Kota TANGERANG",
+    "is_active": true
+  },
+  {
+    "region_key": "tangerangselatan",
+    "spse_url": "https://spse.inaproc.id/tangerangselatankota",
+    "agency_name": "Kota TANGERANG SELATAN",
+    "is_active": true
+  },
+  {
+    "region_key": "bengkuluselatan",
+    "spse_url": "https://spse.inaproc.id/bengkuluselatankab",
+    "agency_name": "Kab. BENGKULU SELATAN",
+    "is_active": true
+  },
+  {
+    "region_key": "bengkulutengah",
+    "spse_url": "https://spse.inaproc.id/bengkulutengahkab",
+    "agency_name": "Kab. BENGKULU TENGAH",
+    "is_active": true
+  },
+  {
+    "region_key": "bengkuluutara",
+    "spse_url": "https://spse.inaproc.id/bengkuluutarakab",
+    "agency_name": "Kab. BENGKULU UTARA",
+    "is_active": true
+  },
+  {
+    "region_key": "kaur",
+    "spse_url": "https://spse.inaproc.id/kaurkab",
+    "agency_name": "Kab. KAUR",
+    "is_active": true
+  },
+  {
+    "region_key": "kepahiang",
+    "spse_url": "https://spse.inaproc.id/kepahiangkab",
+    "agency_name": "Kab. KEPAHIANG",
+    "is_active": true
+  },
+  {
+    "region_key": "lebong",
+    "spse_url": "https://spse.inaproc.id/lebongkab",
+    "agency_name": "Kab. LEBONG",
+    "is_active": true
+  },
+  {
+    "region_key": "mukomuko",
+    "spse_url": "https://spse.inaproc.id/mukomukokab",
+    "agency_name": "Kab. MUKO MUKO",
+    "is_active": true
+  },
+  {
+    "region_key": "rejanglebong",
+    "spse_url": "https://spse.inaproc.id/rejanglebongkab",
+    "agency_name": "Kab. REJANG LEBONG",
+    "is_active": true
+  },
+  {
+    "region_key": "seluma",
+    "spse_url": "https://spse.inaproc.id/selumakab",
+    "agency_name": "Kab. SELUMA",
+    "is_active": true
+  },
+  {
+    "region_key": "bengkulu",
+    "spse_url": "https://spse.inaproc.id/bengkulukota",
+    "agency_name": "Kota BENGKULU",
+    "is_active": true
+  },
+  {
+    "region_key": "bantul",
+    "spse_url": "https://spse.inaproc.id/bantulkab",
+    "agency_name": "Kab. BANTUL",
+    "is_active": true
+  },
+  {
+    "region_key": "gunungkidul",
+    "spse_url": "https://spse.inaproc.id/gunungkidulkab",
+    "agency_name": "Kab. GUNUNGKIDUL",
+    "is_active": true
+  },
+  {
+    "region_key": "kulonprogo",
+    "spse_url": "https://spse.inaproc.id/kulonprogokab",
+    "agency_name": "Kab. KULON PROGO",
+    "is_active": true
+  },
+  {
+    "region_key": "sleman",
+    "spse_url": "https://spse.inaproc.id/slemankab",
+    "agency_name": "Kab. SLEMAN",
+    "is_active": true
+  },
+  {
+    "region_key": "yogyakarta",
+    "spse_url": "https://spse.inaproc.id/yogyakartakota",
+    "agency_name": "Kota YOGYAKARTA",
+    "is_active": true
+  },
+  {
+    "region_key": "kepulauanseribu",
+    "spse_url": "https://spse.inaproc.id/kepulauanseribukab",
+    "agency_name": "Kab. KEPULAUAN SERIBU",
+    "is_active": true
+  },
+  {
+    "region_key": "jakartabarat",
+    "spse_url": "https://spse.inaproc.id/jakartabaratkota",
+    "agency_name": "Kota JAKARTA BARAT",
+    "is_active": true
+  },
+  {
+    "region_key": "jakartapusat",
+    "spse_url": "https://spse.inaproc.id/jakartapusatkota",
+    "agency_name": "Kota JAKARTA PUSAT",
+    "is_active": true
+  },
+  {
+    "region_key": "jakartaselatan",
+    "spse_url": "https://spse.inaproc.id/jakartaselatankota",
+    "agency_name": "Kota JAKARTA SELATAN",
+    "is_active": true
+  },
+  {
+    "region_key": "jakartatimur",
+    "spse_url": "https://spse.inaproc.id/jakartatimurkota",
+    "agency_name": "Kota JAKARTA TIMUR",
+    "is_active": true
+  },
+  {
+    "region_key": "jakartautara",
+    "spse_url": "https://spse.inaproc.id/jakartautarakota",
+    "agency_name": "Kota JAKARTA UTARA",
+    "is_active": true
+  },
+  {
+    "region_key": "boalemo",
+    "spse_url": "https://spse.inaproc.id/boalemokab",
+    "agency_name": "Kab. BOALEMO",
+    "is_active": true
+  },
+  {
+    "region_key": "bonebolango",
+    "spse_url": "https://spse.inaproc.id/bonebolangokab",
+    "agency_name": "Kab. BONE BOLANGO",
+    "is_active": true
+  },
+  {
+    "region_key": "gorontalo",
+    "spse_url": "https://spse.inaproc.id/gorontalokab",
+    "agency_name": "Kab. GORONTALO",
+    "is_active": true
+  },
+  {
+    "region_key": "gorontaloutara",
+    "spse_url": "https://spse.inaproc.id/gorontaloutarakab",
+    "agency_name": "Kab. GORONTALO UTARA",
+    "is_active": true
+  },
+  {
+    "region_key": "pohuwato",
+    "spse_url": "https://spse.inaproc.id/pohuwatokab",
+    "agency_name": "Kab. POHUWATO",
+    "is_active": true
+  },
+  {
+    "region_key": "gorontalo",
+    "spse_url": "https://spse.inaproc.id/gorontalokota",
+    "agency_name": "Kota GORONTALO",
+    "is_active": true
+  },
+  {
+    "region_key": "batanghari",
+    "spse_url": "https://spse.inaproc.id/batangharikab",
+    "agency_name": "Kab. BATANGHARI",
+    "is_active": true
+  },
+  {
+    "region_key": "bungo",
+    "spse_url": "https://spse.inaproc.id/bungokab",
+    "agency_name": "Kab. BUNGO",
+    "is_active": true
+  },
+  {
+    "region_key": "kerinci",
+    "spse_url": "https://spse.inaproc.id/kerincikab",
+    "agency_name": "Kab. KERINCI",
+    "is_active": true
+  },
+  {
+    "region_key": "merangin",
+    "spse_url": "https://spse.inaproc.id/meranginkab",
+    "agency_name": "Kab. MERANGIN",
+    "is_active": true
+  },
+  {
+    "region_key": "muarojambi",
+    "spse_url": "https://spse.inaproc.id/muarojambikab",
+    "agency_name": "Kab. MUARO JAMBI",
+    "is_active": true
+  },
+  {
+    "region_key": "sarolangun",
+    "spse_url": "https://spse.inaproc.id/sarolangunkab",
+    "agency_name": "Kab. SAROLANGUN",
+    "is_active": true
+  },
+  {
+    "region_key": "tanjungjabungbarat",
+    "spse_url": "https://spse.inaproc.id/tanjungjabungbaratkab",
+    "agency_name": "Kab. TANJUNG JABUNG BARAT",
+    "is_active": true
+  },
+  {
+    "region_key": "tanjungjabungtimur",
+    "spse_url": "https://spse.inaproc.id/tanjungjabungtimurkab",
+    "agency_name": "Kab. TANJUNG JABUNG TIMUR",
+    "is_active": true
+  },
+  {
+    "region_key": "tebo",
+    "spse_url": "https://spse.inaproc.id/tebokab",
+    "agency_name": "Kab. TEBO",
+    "is_active": true
+  },
+  {
+    "region_key": "jambi",
+    "spse_url": "https://spse.inaproc.id/jambikota",
+    "agency_name": "Kota JAMBI",
+    "is_active": true
+  },
+  {
+    "region_key": "bandung",
+    "spse_url": "https://spse.inaproc.id/bandungkab",
+    "agency_name": "Kab. BANDUNG",
+    "is_active": true
+  },
+  {
+    "region_key": "bandungbarat",
+    "spse_url": "https://spse.inaproc.id/bandungbaratkab",
+    "agency_name": "Kab. BANDUNG BARAT",
+    "is_active": true
+  },
+  {
+    "region_key": "bekasi",
+    "spse_url": "https://spse.inaproc.id/bekasikab",
+    "agency_name": "Kab. BEKASI",
+    "is_active": true
+  },
+  {
+    "region_key": "bogor",
+    "spse_url": "https://spse.inaproc.id/bogorkab",
+    "agency_name": "Kab. BOGOR",
+    "is_active": true
+  },
+  {
+    "region_key": "ciamis",
+    "spse_url": "https://spse.inaproc.id/ciamiskab",
+    "agency_name": "Kab. CIAMIS",
+    "is_active": true
+  },
+  {
+    "region_key": "cianjur",
+    "spse_url": "https://spse.inaproc.id/cianjurkab",
+    "agency_name": "Kab. CIANJUR",
+    "is_active": true
+  },
+  {
+    "region_key": "cirebon",
+    "spse_url": "https://spse.inaproc.id/cirebonkab",
+    "agency_name": "Kab. CIREBON",
+    "is_active": true
+  },
+  {
+    "region_key": "garut",
+    "spse_url": "https://spse.inaproc.id/garutkab",
+    "agency_name": "Kab. GARUT",
+    "is_active": true
+  },
+  {
+    "region_key": "indramayu",
+    "spse_url": "https://spse.inaproc.id/indramayukab",
+    "agency_name": "Kab. INDRAMAYU",
+    "is_active": true
+  },
+  {
+    "region_key": "karawang",
+    "spse_url": "https://spse.inaproc.id/karawangkab",
+    "agency_name": "Kab. KARAWANG",
+    "is_active": true
+  },
+  {
+    "region_key": "kuningan",
+    "spse_url": "https://spse.inaproc.id/kuningankab",
+    "agency_name": "Kab. KUNINGAN",
+    "is_active": true
+  },
+  {
+    "region_key": "majalengka",
+    "spse_url": "https://spse.inaproc.id/majalengkakab",
+    "agency_name": "Kab. MAJALENGKA",
+    "is_active": true
+  },
+  {
+    "region_key": "pangandaran",
+    "spse_url": "https://spse.inaproc.id/pangandarankab",
+    "agency_name": "Kab. PANGANDARAN",
+    "is_active": true
+  },
+  {
+    "region_key": "purwakarta",
+    "spse_url": "https://spse.inaproc.id/purwakartakab",
+    "agency_name": "Kab. PURWAKARTA",
+    "is_active": true
+  },
+  {
+    "region_key": "subang",
+    "spse_url": "https://spse.inaproc.id/subangkab",
+    "agency_name": "Kab. SUBANG",
+    "is_active": true
+  },
+  {
+    "region_key": "sukabumi",
+    "spse_url": "https://spse.inaproc.id/sukabumikab",
+    "agency_name": "Kab. SUKABUMI",
+    "is_active": true
+  },
+  {
+    "region_key": "sumedang",
+    "spse_url": "https://spse.inaproc.id/sumedangkab",
+    "agency_name": "Kab. SUMEDANG",
+    "is_active": true
+  },
+  {
+    "region_key": "tasikmalaya",
+    "spse_url": "https://spse.inaproc.id/tasikmalayakab",
+    "agency_name": "Kab. TASIKMALAYA",
+    "is_active": true
+  },
+  {
+    "region_key": "bandung",
+    "spse_url": "https://spse.inaproc.id/bandungkota",
+    "agency_name": "Kota BANDUNG",
+    "is_active": true
+  },
+  {
+    "region_key": "banjar",
+    "spse_url": "https://spse.inaproc.id/banjarkota",
+    "agency_name": "Kota BANJAR",
+    "is_active": true
+  },
+  {
+    "region_key": "bekasi",
+    "spse_url": "https://spse.inaproc.id/bekasikota",
+    "agency_name": "Kota BEKASI",
+    "is_active": true
+  },
+  {
+    "region_key": "bogor",
+    "spse_url": "https://spse.inaproc.id/bogorkota",
+    "agency_name": "Kota BOGOR",
+    "is_active": true
+  },
+  {
+    "region_key": "cimahi",
+    "spse_url": "https://spse.inaproc.id/cimahikota",
+    "agency_name": "Kota CIMAHI",
+    "is_active": true
+  },
+  {
+    "region_key": "cirebon",
+    "spse_url": "https://spse.inaproc.id/cirebonkota",
+    "agency_name": "Kota CIREBON",
+    "is_active": true
+  },
+  {
+    "region_key": "depok",
+    "spse_url": "https://spse.inaproc.id/depokkota",
+    "agency_name": "Kota DEPOK",
+    "is_active": true
+  },
+  {
+    "region_key": "sukabumi",
+    "spse_url": "https://spse.inaproc.id/sukabumikota",
+    "agency_name": "Kota SUKABUMI",
+    "is_active": true
+  },
+  {
+    "region_key": "tasikmalaya",
+    "spse_url": "https://spse.inaproc.id/tasikmalayakota",
+    "agency_name": "Kota TASIKMALAYA",
+    "is_active": true
+  },
+  {
+    "region_key": "banjarnegara",
+    "spse_url": "https://spse.inaproc.id/banjarnegarakab",
+    "agency_name": "Kab. BANJARNEGARA",
+    "is_active": true
+  },
+  {
+    "region_key": "banyumas",
+    "spse_url": "https://spse.inaproc.id/banyumaskab",
+    "agency_name": "Kab. BANYUMAS",
+    "is_active": true
+  },
+  {
+    "region_key": "batang",
+    "spse_url": "https://spse.inaproc.id/batangkab",
+    "agency_name": "Kab. BATANG",
+    "is_active": true
+  },
+  {
+    "region_key": "blora",
+    "spse_url": "https://spse.inaproc.id/blorakab",
+    "agency_name": "Kab. BLORA",
+    "is_active": true
+  },
+  {
+    "region_key": "boyolali",
+    "spse_url": "https://spse.inaproc.id/boyolalikab",
+    "agency_name": "Kab. BOYOLALI",
+    "is_active": true
+  },
+  {
+    "region_key": "brebes",
+    "spse_url": "https://spse.inaproc.id/brebeskab",
+    "agency_name": "Kab. BREBES",
+    "is_active": true
+  },
+  {
+    "region_key": "cilacap",
+    "spse_url": "https://spse.inaproc.id/cilacapkab",
+    "agency_name": "Kab. CILACAP",
+    "is_active": true
+  },
+  {
+    "region_key": "demak",
+    "spse_url": "https://spse.inaproc.id/demakkab",
+    "agency_name": "Kab. DEMAK",
+    "is_active": true
+  },
+  {
+    "region_key": "grobogan",
+    "spse_url": "https://spse.inaproc.id/grobogankab",
+    "agency_name": "Kab. GROBOGAN",
+    "is_active": true
+  },
+  {
+    "region_key": "jepara",
+    "spse_url": "https://spse.inaproc.id/jeparakab",
+    "agency_name": "Kab. JEPARA",
+    "is_active": true
+  },
+  {
+    "region_key": "karanganyar",
+    "spse_url": "https://spse.inaproc.id/karanganyarkab",
+    "agency_name": "Kab. KARANGANYAR",
+    "is_active": true
+  },
+  {
+    "region_key": "kebumen",
+    "spse_url": "https://spse.inaproc.id/kebumenkab",
+    "agency_name": "Kab. KEBUMEN",
+    "is_active": true
+  },
+  {
+    "region_key": "kendal",
+    "spse_url": "https://spse.inaproc.id/kendalkab",
+    "agency_name": "Kab. KENDAL",
+    "is_active": true
+  },
+  {
+    "region_key": "klaten",
+    "spse_url": "https://spse.inaproc.id/klatenkab",
+    "agency_name": "Kab. KLATEN",
+    "is_active": true
+  },
+  {
+    "region_key": "kudus",
+    "spse_url": "https://spse.inaproc.id/kuduskab",
+    "agency_name": "Kab. KUDUS",
+    "is_active": true
+  },
+  {
+    "region_key": "magelang",
+    "spse_url": "https://spse.inaproc.id/magelangkab",
+    "agency_name": "Kab. MAGELANG",
+    "is_active": true
+  },
+  {
+    "region_key": "pati",
+    "spse_url": "https://spse.inaproc.id/patikab",
+    "agency_name": "Kab. PATI",
+    "is_active": true
+  },
+  {
+    "region_key": "pekalongan",
+    "spse_url": "https://spse.inaproc.id/pekalongankab",
+    "agency_name": "Kab. PEKALONGAN",
+    "is_active": true
+  },
+  {
+    "region_key": "pemalang",
+    "spse_url": "https://spse.inaproc.id/pemalangkab",
+    "agency_name": "Kab. PEMALANG",
+    "is_active": true
+  },
+  {
+    "region_key": "purbalingga",
+    "spse_url": "https://spse.inaproc.id/purbalinggakab",
+    "agency_name": "Kab. PURBALINGGA",
+    "is_active": true
+  },
+  {
+    "region_key": "purworejo",
+    "spse_url": "https://spse.inaproc.id/purworejokab",
+    "agency_name": "Kab. PURWOREJO",
+    "is_active": true
+  },
+  {
+    "region_key": "rembang",
+    "spse_url": "https://spse.inaproc.id/rembangkab",
+    "agency_name": "Kab. REMBANG",
+    "is_active": true
+  },
+  {
+    "region_key": "semarang",
+    "spse_url": "https://spse.inaproc.id/semarangkab",
+    "agency_name": "Kab. SEMARANG",
+    "is_active": true
+  },
+  {
+    "region_key": "sragen",
+    "spse_url": "https://spse.inaproc.id/sragenkab",
+    "agency_name": "Kab. SRAGEN",
+    "is_active": true
+  },
+  {
+    "region_key": "sukoharjo",
+    "spse_url": "https://spse.inaproc.id/sukoharjokab",
+    "agency_name": "Kab. SUKOHARJO",
+    "is_active": true
+  },
+  {
+    "region_key": "tegal",
+    "spse_url": "https://spse.inaproc.id/tegalkab",
+    "agency_name": "Kab. TEGAL",
+    "is_active": true
+  },
+  {
+    "region_key": "temanggung",
+    "spse_url": "https://spse.inaproc.id/temanggungkab",
+    "agency_name": "Kab. TEMANGGUNG",
+    "is_active": true
+  },
+  {
+    "region_key": "wonogiri",
+    "spse_url": "https://spse.inaproc.id/wonogirikab",
+    "agency_name": "Kab. WONOGIRI",
+    "is_active": true
+  },
+  {
+    "region_key": "wonosobo",
+    "spse_url": "https://spse.inaproc.id/wonosobokab",
+    "agency_name": "Kab. WONOSOBO",
+    "is_active": true
+  },
+  {
+    "region_key": "magelang",
+    "spse_url": "https://spse.inaproc.id/magelangkota",
+    "agency_name": "Kota MAGELANG",
+    "is_active": true
+  },
+  {
+    "region_key": "pekalongan",
+    "spse_url": "https://spse.inaproc.id/pekalongankota",
+    "agency_name": "Kota PEKALONGAN",
+    "is_active": true
+  },
+  {
+    "region_key": "salatiga",
+    "spse_url": "https://spse.inaproc.id/salatigakota",
+    "agency_name": "Kota SALATIGA",
+    "is_active": true
+  },
+  {
+    "region_key": "semarang",
+    "spse_url": "https://spse.inaproc.id/semarangkota",
+    "agency_name": "Kota SEMARANG",
+    "is_active": true
+  },
+  {
+    "region_key": "surakarta",
+    "spse_url": "https://spse.inaproc.id/surakartakota",
+    "agency_name": "Kota SURAKARTA",
+    "is_active": true
+  },
+  {
+    "region_key": "tegal",
+    "spse_url": "https://spse.inaproc.id/tegalkota",
+    "agency_name": "Kota TEGAL",
+    "is_active": true
+  },
+  {
+    "region_key": "bangkalan",
+    "spse_url": "https://spse.inaproc.id/bangkalankab",
+    "agency_name": "Kab. BANGKALAN",
+    "is_active": true
+  },
+  {
+    "region_key": "banyuwangi",
+    "spse_url": "https://spse.inaproc.id/banyuwangikab",
+    "agency_name": "Kab. BANYUWANGI",
+    "is_active": true
+  },
+  {
+    "region_key": "blitar",
+    "spse_url": "https://spse.inaproc.id/blitarkab",
+    "agency_name": "Kab. BLITAR",
+    "is_active": true
+  },
+  {
+    "region_key": "bojonegoro",
+    "spse_url": "https://spse.inaproc.id/bojonegorokab",
+    "agency_name": "Kab. BOJONEGORO",
+    "is_active": true
+  },
+  {
+    "region_key": "bondowoso",
+    "spse_url": "https://spse.inaproc.id/bondowosokab",
+    "agency_name": "Kab. BONDOWOSO",
+    "is_active": true
+  },
+  {
+    "region_key": "gresik",
+    "spse_url": "https://spse.inaproc.id/gresikkab",
+    "agency_name": "Kab. GRESIK",
+    "is_active": true
+  },
+  {
+    "region_key": "jember",
+    "spse_url": "https://spse.inaproc.id/jemberkab",
+    "agency_name": "Kab. JEMBER",
+    "is_active": true
+  },
+  {
+    "region_key": "jombang",
+    "spse_url": "https://spse.inaproc.id/jombangkab",
+    "agency_name": "Kab. JOMBANG",
+    "is_active": true
+  },
+  {
+    "region_key": "kediri",
+    "spse_url": "https://spse.inaproc.id/kedirikab",
+    "agency_name": "Kab. KEDIRI",
+    "is_active": true
+  },
+  {
+    "region_key": "lamongan",
+    "spse_url": "https://spse.inaproc.id/lamongankab",
+    "agency_name": "Kab. LAMONGAN",
+    "is_active": true
+  },
+  {
+    "region_key": "lumajang",
+    "spse_url": "https://spse.inaproc.id/lumajangkab",
+    "agency_name": "Kab. LUMAJANG",
+    "is_active": true
+  },
+  {
+    "region_key": "madiun",
+    "spse_url": "https://spse.inaproc.id/madiunkab",
+    "agency_name": "Kab. MADIUN",
+    "is_active": true
+  },
+  {
+    "region_key": "magetan",
+    "spse_url": "https://spse.inaproc.id/magetankab",
+    "agency_name": "Kab. MAGETAN",
+    "is_active": true
+  },
+  {
+    "region_key": "malang",
+    "spse_url": "https://spse.inaproc.id/malangkab",
+    "agency_name": "Kab. MALANG",
+    "is_active": true
+  },
+  {
+    "region_key": "mojokerto",
+    "spse_url": "https://spse.inaproc.id/mojokertokab",
+    "agency_name": "Kab. MOJOKERTO",
+    "is_active": true
+  },
+  {
+    "region_key": "nganjuk",
+    "spse_url": "https://spse.inaproc.id/nganjukkab",
+    "agency_name": "Kab. NGANJUK",
+    "is_active": true
+  },
+  {
+    "region_key": "ngawi",
+    "spse_url": "https://spse.inaproc.id/ngawikab",
+    "agency_name": "Kab. NGAWI",
+    "is_active": true
+  },
+  {
+    "region_key": "pacitan",
+    "spse_url": "https://spse.inaproc.id/pacitankab",
+    "agency_name": "Kab. PACITAN",
+    "is_active": true
+  },
+  {
+    "region_key": "pamekasan",
+    "spse_url": "https://spse.inaproc.id/pamekasankab",
+    "agency_name": "Kab. PAMEKASAN",
+    "is_active": true
+  },
+  {
+    "region_key": "pasuruan",
+    "spse_url": "https://spse.inaproc.id/pasuruankab",
+    "agency_name": "Kab. PASURUAN",
+    "is_active": true
+  },
+  {
+    "region_key": "ponorogo",
+    "spse_url": "https://spse.inaproc.id/ponorogokab",
+    "agency_name": "Kab. PONOROGO",
+    "is_active": true
+  },
+  {
+    "region_key": "probolinggo",
+    "spse_url": "https://spse.inaproc.id/probolinggokab",
+    "agency_name": "Kab. PROBOLINGGO",
+    "is_active": true
+  },
+  {
+    "region_key": "sampang",
+    "spse_url": "https://spse.inaproc.id/sampangkab",
+    "agency_name": "Kab. SAMPANG",
+    "is_active": true
+  },
+  {
+    "region_key": "sidoarjo",
+    "spse_url": "https://spse.inaproc.id/sidoarjokab",
+    "agency_name": "Kab. SIDOARJO",
+    "is_active": true
+  },
+  {
+    "region_key": "situbondo",
+    "spse_url": "https://spse.inaproc.id/situbondokab",
+    "agency_name": "Kab. SITUBONDO",
+    "is_active": true
+  },
+  {
+    "region_key": "sumenep",
+    "spse_url": "https://spse.inaproc.id/sumenepkab",
+    "agency_name": "Kab. SUMENEP",
+    "is_active": true
+  },
+  {
+    "region_key": "trenggalek",
+    "spse_url": "https://spse.inaproc.id/trenggalekkab",
+    "agency_name": "Kab. TRENGGALEK",
+    "is_active": true
+  },
+  {
+    "region_key": "tuban",
+    "spse_url": "https://spse.inaproc.id/tubankab",
+    "agency_name": "Kab. TUBAN",
+    "is_active": true
+  },
+  {
+    "region_key": "tulungagung",
+    "spse_url": "https://spse.inaproc.id/tulungagungkab",
+    "agency_name": "Kab. TULUNGAGUNG",
+    "is_active": true
+  },
+  {
+    "region_key": "batu",
+    "spse_url": "https://spse.inaproc.id/batukota",
+    "agency_name": "Kota BATU",
+    "is_active": true
+  },
+  {
+    "region_key": "blitar",
+    "spse_url": "https://spse.inaproc.id/blitarkota",
+    "agency_name": "Kota BLITAR",
+    "is_active": true
+  },
+  {
+    "region_key": "kediri",
+    "spse_url": "https://spse.inaproc.id/kedirikota",
+    "agency_name": "Kota KEDIRI",
+    "is_active": true
+  },
+  {
+    "region_key": "madiun",
+    "spse_url": "https://spse.inaproc.id/madiunkota",
+    "agency_name": "Kota MADIUN",
+    "is_active": true
+  },
+  {
+    "region_key": "malang",
+    "spse_url": "https://spse.inaproc.id/malangkota",
+    "agency_name": "Kota MALANG",
+    "is_active": true
+  },
+  {
+    "region_key": "mojokerto",
+    "spse_url": "https://spse.inaproc.id/mojokertokota",
+    "agency_name": "Kota MOJOKERTO",
+    "is_active": true
+  },
+  {
+    "region_key": "pasuruan",
+    "spse_url": "https://spse.inaproc.id/pasuruankota",
+    "agency_name": "Kota PASURUAN",
+    "is_active": true
+  },
+  {
+    "region_key": "probolinggo",
+    "spse_url": "https://spse.inaproc.id/probolinggokota",
+    "agency_name": "Kota PROBOLINGGO",
+    "is_active": true
+  },
+  {
+    "region_key": "surabaya",
+    "spse_url": "https://spse.inaproc.id/surabayakota",
+    "agency_name": "Kota SURABAYA",
+    "is_active": true
+  },
+  {
+    "region_key": "bengkayang",
+    "spse_url": "https://spse.inaproc.id/bengkayangkab",
+    "agency_name": "Kab. BENGKAYANG",
+    "is_active": true
+  },
+  {
+    "region_key": "kapuashulu",
+    "spse_url": "https://spse.inaproc.id/kapuashulukab",
+    "agency_name": "Kab. KAPUAS HULU",
+    "is_active": true
+  },
+  {
+    "region_key": "kayongutara",
+    "spse_url": "https://spse.inaproc.id/kayongutarakab",
+    "agency_name": "Kab. KAYONG UTARA",
+    "is_active": true
+  },
+  {
+    "region_key": "ketapang",
+    "spse_url": "https://spse.inaproc.id/ketapangkab",
+    "agency_name": "Kab. KETAPANG",
+    "is_active": true
+  },
+  {
+    "region_key": "kuburaya",
+    "spse_url": "https://spse.inaproc.id/kuburayakab",
+    "agency_name": "Kab. KUBU RAYA",
+    "is_active": true
+  },
+  {
+    "region_key": "landak",
+    "spse_url": "https://spse.inaproc.id/landakkab",
+    "agency_name": "Kab. LANDAK",
+    "is_active": true
+  },
+  {
+    "region_key": "melawi",
+    "spse_url": "https://spse.inaproc.id/melawikab",
+    "agency_name": "Kab. MELAWI",
+    "is_active": true
+  },
+  {
+    "region_key": "mempawah",
+    "spse_url": "https://spse.inaproc.id/mempawahkab",
+    "agency_name": "Kab. MEMPAWAH",
+    "is_active": true
+  },
+  {
+    "region_key": "sambas",
+    "spse_url": "https://spse.inaproc.id/sambaskab",
+    "agency_name": "Kab. SAMBAS",
+    "is_active": true
+  },
+  {
+    "region_key": "sanggau",
+    "spse_url": "https://spse.inaproc.id/sanggaukab",
+    "agency_name": "Kab. SANGGAU",
+    "is_active": true
+  },
+  {
+    "region_key": "sekadau",
+    "spse_url": "https://spse.inaproc.id/sekadaukab",
+    "agency_name": "Kab. SEKADAU",
+    "is_active": true
+  },
+  {
+    "region_key": "sintang",
+    "spse_url": "https://spse.inaproc.id/sintangkab",
+    "agency_name": "Kab. SINTANG",
+    "is_active": true
+  },
+  {
+    "region_key": "pontianak",
+    "spse_url": "https://spse.inaproc.id/pontianakkota",
+    "agency_name": "Kota PONTIANAK",
+    "is_active": true
+  },
+  {
+    "region_key": "singkawang",
+    "spse_url": "https://spse.inaproc.id/singkawangkota",
+    "agency_name": "Kota SINGKAWANG",
+    "is_active": true
+  },
+  {
+    "region_key": "balangan",
+    "spse_url": "https://spse.inaproc.id/balangankab",
+    "agency_name": "Kab. BALANGAN",
+    "is_active": true
+  },
+  {
+    "region_key": "banjar",
+    "spse_url": "https://spse.inaproc.id/banjarkab",
+    "agency_name": "Kab. BANJAR",
+    "is_active": true
+  },
+  {
+    "region_key": "baritokuala",
+    "spse_url": "https://spse.inaproc.id/baritokualakab",
+    "agency_name": "Kab. BARITO KUALA",
+    "is_active": true
+  },
+  {
+    "region_key": "hulusungaiselatan",
+    "spse_url": "https://spse.inaproc.id/hulusungaiselatankab",
+    "agency_name": "Kab. HULU SUNGAI SELATAN",
+    "is_active": true
+  },
+  {
+    "region_key": "hulusungaitengah",
+    "spse_url": "https://spse.inaproc.id/hulusungaitengahkab",
+    "agency_name": "Kab. HULU SUNGAI TENGAH",
+    "is_active": true
+  },
+  {
+    "region_key": "hulusungaiutara",
+    "spse_url": "https://spse.inaproc.id/hulusungaiutarakab",
+    "agency_name": "Kab. HULU SUNGAI UTARA",
+    "is_active": true
+  },
+  {
+    "region_key": "tabalong",
+    "spse_url": "https://spse.inaproc.id/tabalongkab",
+    "agency_name": "Kab. TABALONG",
+    "is_active": true
+  },
+  {
+    "region_key": "tanahbumbu",
+    "spse_url": "https://spse.inaproc.id/tanahbumbukab",
+    "agency_name": "Kab. TANAH BUMBU",
+    "is_active": true
+  },
+  {
+    "region_key": "tanahlaut",
+    "spse_url": "https://spse.inaproc.id/tanahlautkab",
+    "agency_name": "Kab. TANAH LAUT",
+    "is_active": true
+  },
+  {
+    "region_key": "tapin",
+    "spse_url": "https://spse.inaproc.id/tapinkab",
+    "agency_name": "Kab. TAPIN",
+    "is_active": true
+  },
+  {
+    "region_key": "banjarbaru",
+    "spse_url": "https://spse.inaproc.id/banjarbarukota",
+    "agency_name": "Kota BANJARBARU",
+    "is_active": true
+  },
+  {
+    "region_key": "banjarmasin",
+    "spse_url": "https://spse.inaproc.id/banjarmasinkota",
+    "agency_name": "Kota BANJARMASIN",
+    "is_active": true
+  },
+  {
+    "region_key": "baritoselatan",
+    "spse_url": "https://spse.inaproc.id/baritoselatankab",
+    "agency_name": "Kab. BARITO SELATAN",
+    "is_active": true
+  },
+  {
+    "region_key": "baritotimur",
+    "spse_url": "https://spse.inaproc.id/baritotimurkab",
+    "agency_name": "Kab. BARITO TIMUR",
+    "is_active": true
+  },
+  {
+    "region_key": "baritoutara",
+    "spse_url": "https://spse.inaproc.id/baritoutarakab",
+    "agency_name": "Kab. BARITO UTARA",
+    "is_active": true
+  },
+  {
+    "region_key": "gunungmas",
+    "spse_url": "https://spse.inaproc.id/gunungmaskab",
+    "agency_name": "Kab. GUNUNG MAS",
+    "is_active": true
+  },
+  {
+    "region_key": "kapuas",
+    "spse_url": "https://spse.inaproc.id/kapuaskab",
+    "agency_name": "Kab. KAPUAS",
+    "is_active": true
+  },
+  {
+    "region_key": "katingan",
+    "spse_url": "https://spse.inaproc.id/katingankab",
+    "agency_name": "Kab. KATINGAN",
+    "is_active": true
+  },
+  {
+    "region_key": "lamandau",
+    "spse_url": "https://spse.inaproc.id/lamandaukab",
+    "agency_name": "Kab. LAMANDAU",
+    "is_active": true
+  },
+  {
+    "region_key": "murungraya",
+    "spse_url": "https://spse.inaproc.id/murungrayakab",
+    "agency_name": "Kab. MURUNG RAYA",
+    "is_active": true
+  },
+  {
+    "region_key": "pulangpisau",
+    "spse_url": "https://spse.inaproc.id/pulangpisaukab",
+    "agency_name": "Kab. PULANG PISAU",
+    "is_active": true
+  },
+  {
+    "region_key": "seruyan",
+    "spse_url": "https://spse.inaproc.id/seruyankab",
+    "agency_name": "Kab. SERUYAN",
+    "is_active": true
+  },
+  {
+    "region_key": "sukamara",
+    "spse_url": "https://spse.inaproc.id/sukamarakab",
+    "agency_name": "Kab. SUKAMARA",
+    "is_active": true
+  },
+  {
+    "region_key": "palangkaraya",
+    "spse_url": "https://spse.inaproc.id/palangkarayakota",
+    "agency_name": "Kota PALANGKARAYA",
+    "is_active": true
+  },
+  {
+    "region_key": "berau",
+    "spse_url": "https://spse.inaproc.id/beraukab",
+    "agency_name": "Kab. BERAU",
+    "is_active": true
+  },
+  {
+    "region_key": "kutaibarat",
+    "spse_url": "https://spse.inaproc.id/kutaibaratkab",
+    "agency_name": "Kab. KUTAI BARAT",
+    "is_active": true
+  },
+  {
+    "region_key": "kutaikartanegara",
+    "spse_url": "https://spse.inaproc.id/kutaikartanegarakab",
+    "agency_name": "Kab. KUTAI KARTANEGARA",
+    "is_active": true
+  },
+  {
+    "region_key": "kutaitimur",
+    "spse_url": "https://spse.inaproc.id/kutaitimurkab",
+    "agency_name": "Kab. KUTAI TIMUR",
+    "is_active": true
+  },
+  {
+    "region_key": "mahakamulu",
+    "spse_url": "https://spse.inaproc.id/mahakamulukab",
+    "agency_name": "Kab. MAHAKAM ULU",
+    "is_active": true
+  },
+  {
+    "region_key": "paser",
+    "spse_url": "https://spse.inaproc.id/paserkab",
+    "agency_name": "Kab. PASER",
+    "is_active": true
+  },
+  {
+    "region_key": "penajampaserutara",
+    "spse_url": "https://spse.inaproc.id/penajampaserutarakab",
+    "agency_name": "Kab. PENAJAM PASER UTARA",
+    "is_active": true
+  },
+  {
+    "region_key": "balikpapan",
+    "spse_url": "https://spse.inaproc.id/balikpapankota",
+    "agency_name": "Kota BALIKPAPAN",
+    "is_active": true
+  },
+  {
+    "region_key": "bontang",
+    "spse_url": "https://spse.inaproc.id/bontangkota",
+    "agency_name": "Kota BONTANG",
+    "is_active": true
+  },
+  {
+    "region_key": "samarinda",
+    "spse_url": "https://spse.inaproc.id/samarindakota",
+    "agency_name": "Kota SAMARINDA",
+    "is_active": true
+  },
+  {
+    "region_key": "bulungan",
+    "spse_url": "https://spse.inaproc.id/bulungankab",
+    "agency_name": "Kab. BULUNGAN",
+    "is_active": true
+  },
+  {
+    "region_key": "malinau",
+    "spse_url": "https://spse.inaproc.id/malinaukab",
+    "agency_name": "Kab. MALINAU",
+    "is_active": true
+  },
+  {
+    "region_key": "nunukan",
+    "spse_url": "https://spse.inaproc.id/nunukankab",
+    "agency_name": "Kab. NUNUKAN",
+    "is_active": true
+  },
+  {
+    "region_key": "tanatidung",
+    "spse_url": "https://spse.inaproc.id/tanatidungkab",
+    "agency_name": "Kab. TANA TIDUNG",
+    "is_active": true
+  },
+  {
+    "region_key": "tarakan",
+    "spse_url": "https://spse.inaproc.id/tarakankota",
+    "agency_name": "Kota TARAKAN",
+    "is_active": true
+  },
+  {
+    "region_key": "bangka",
+    "spse_url": "https://spse.inaproc.id/bangkakab",
+    "agency_name": "Kab. BANGKA",
+    "is_active": true
+  },
+  {
+    "region_key": "bangkabarat",
+    "spse_url": "https://spse.inaproc.id/bangkabaratkab",
+    "agency_name": "Kab. BANGKA BARAT",
+    "is_active": true
+  },
+  {
+    "region_key": "bangkaselatan",
+    "spse_url": "https://spse.inaproc.id/bangkaselatankab",
+    "agency_name": "Kab. BANGKA SELATAN",
+    "is_active": true
+  },
+  {
+    "region_key": "bangkatengah",
+    "spse_url": "https://spse.inaproc.id/bangkatengahkab",
+    "agency_name": "Kab. BANGKA TENGAH",
+    "is_active": true
+  },
+  {
+    "region_key": "belitung",
+    "spse_url": "https://spse.inaproc.id/belitungkab",
+    "agency_name": "Kab. BELITUNG",
+    "is_active": true
+  },
+  {
+    "region_key": "belitungtimur",
+    "spse_url": "https://spse.inaproc.id/belitungtimurkab",
+    "agency_name": "Kab. BELITUNG TIMUR",
+    "is_active": true
+  },
+  {
+    "region_key": "pangkalpinang",
+    "spse_url": "https://spse.inaproc.id/pangkalpinangkota",
+    "agency_name": "Kota PANGKAL PINANG",
+    "is_active": true
+  },
+  {
+    "region_key": "bintan",
+    "spse_url": "https://spse.inaproc.id/bintankab",
+    "agency_name": "Kab. BINTAN",
+    "is_active": true
+  },
+  {
+    "region_key": "karimun",
+    "spse_url": "https://spse.inaproc.id/karimunkab",
+    "agency_name": "Kab. KARIMUN",
+    "is_active": true
+  },
+  {
+    "region_key": "kepulauananambas",
+    "spse_url": "https://spse.inaproc.id/kepulauananambaskab",
+    "agency_name": "Kab. KEPULAUAN ANAMBAS",
+    "is_active": true
+  },
+  {
+    "region_key": "lingga",
+    "spse_url": "https://spse.inaproc.id/linggakab",
+    "agency_name": "Kab. LINGGA",
+    "is_active": true
+  },
+  {
+    "region_key": "natuna",
+    "spse_url": "https://spse.inaproc.id/natunakab",
+    "agency_name": "Kab. NATUNA",
+    "is_active": true
+  },
+  {
+    "region_key": "batam",
+    "spse_url": "https://spse.inaproc.id/batamkota",
+    "agency_name": "Kota BATAM",
+    "is_active": true
+  },
+  {
+    "region_key": "tanjungpinang",
+    "spse_url": "https://spse.inaproc.id/tanjungpinangkota",
+    "agency_name": "Kota TANJUNG PINANG",
+    "is_active": true
+  },
+  {
+    "region_key": "lampungbarat",
+    "spse_url": "https://spse.inaproc.id/lampungbaratkab",
+    "agency_name": "Kab. LAMPUNG BARAT",
+    "is_active": true
+  },
+  {
+    "region_key": "lampungselatan",
+    "spse_url": "https://spse.inaproc.id/lampungselatankab",
+    "agency_name": "Kab. LAMPUNG SELATAN",
+    "is_active": true
+  },
+  {
+    "region_key": "lampungtengah",
+    "spse_url": "https://spse.inaproc.id/lampungtengahkab",
+    "agency_name": "Kab. LAMPUNG TENGAH",
+    "is_active": true
+  },
+  {
+    "region_key": "lampungtimur",
+    "spse_url": "https://spse.inaproc.id/lampungtimurkab",
+    "agency_name": "Kab. LAMPUNG TIMUR",
+    "is_active": true
+  },
+  {
+    "region_key": "lampungutara",
+    "spse_url": "https://spse.inaproc.id/lampungutarakab",
+    "agency_name": "Kab. LAMPUNG UTARA",
+    "is_active": true
+  },
+  {
+    "region_key": "mesuji",
+    "spse_url": "https://spse.inaproc.id/mesujikab",
+    "agency_name": "Kab. MESUJI",
+    "is_active": true
+  },
+  {
+    "region_key": "pesawaran",
+    "spse_url": "https://spse.inaproc.id/pesawarankab",
+    "agency_name": "Kab. PESAWARAN",
+    "is_active": true
+  },
+  {
+    "region_key": "pesisirbarat",
+    "spse_url": "https://spse.inaproc.id/pesisirbaratkab",
+    "agency_name": "Kab. PESISIR BARAT",
+    "is_active": true
+  },
+  {
+    "region_key": "pringsewu",
+    "spse_url": "https://spse.inaproc.id/pringsewukab",
+    "agency_name": "Kab. PRINGSEWU",
+    "is_active": true
+  },
+  {
+    "region_key": "tanggamus",
+    "spse_url": "https://spse.inaproc.id/tanggamuskab",
+    "agency_name": "Kab. TANGGAMUS",
+    "is_active": true
+  },
+  {
+    "region_key": "tulangbawang",
+    "spse_url": "https://spse.inaproc.id/tulangbawangkab",
+    "agency_name": "Kab. TULANG BAWANG",
+    "is_active": true
+  },
+  {
+    "region_key": "tulangbawangbarat",
+    "spse_url": "https://spse.inaproc.id/tulangbawangbaratkab",
+    "agency_name": "Kab. TULANG BAWANG BARAT",
+    "is_active": true
+  },
+  {
+    "region_key": "waykanan",
+    "spse_url": "https://spse.inaproc.id/waykanankab",
+    "agency_name": "Kab. WAY KANAN",
+    "is_active": true
+  },
+  {
+    "region_key": "bandarlampung",
+    "spse_url": "https://spse.inaproc.id/bandarlampungkota",
+    "agency_name": "Kota BANDAR LAMPUNG",
+    "is_active": true
+  },
+  {
+    "region_key": "metro",
+    "spse_url": "https://spse.inaproc.id/metrokota",
+    "agency_name": "Kota METRO",
+    "is_active": true
+  },
+  {
+    "region_key": "buru",
+    "spse_url": "https://spse.inaproc.id/burukab",
+    "agency_name": "Kab. BURU",
+    "is_active": true
+  },
+  {
+    "region_key": "buruselatan",
+    "spse_url": "https://spse.inaproc.id/buruselatankab",
+    "agency_name": "Kab. BURU SELATAN",
+    "is_active": true
+  },
+  {
+    "region_key": "kepulauanaru",
+    "spse_url": "https://spse.inaproc.id/kepulauanarukab",
+    "agency_name": "Kab. KEPULAUAN ARU",
+    "is_active": true
+  },
+  {
+    "region_key": "malukubaratdaya",
+    "spse_url": "https://spse.inaproc.id/malukubaratdayakab",
+    "agency_name": "Kab. MALUKU BARAT DAYA",
+    "is_active": true
+  },
+  {
+    "region_key": "malukutengah",
+    "spse_url": "https://spse.inaproc.id/malukutengahkab",
+    "agency_name": "Kab. MALUKU TENGAH",
+    "is_active": true
+  },
+  {
+    "region_key": "malukutenggara",
+    "spse_url": "https://spse.inaproc.id/malukutenggarakab",
+    "agency_name": "Kab. MALUKU TENGGARA",
+    "is_active": true
+  },
+  {
+    "region_key": "serambagianbarat",
+    "spse_url": "https://spse.inaproc.id/serambagianbaratkab",
+    "agency_name": "Kab. SERAM BAGIAN BARAT",
+    "is_active": true
+  },
+  {
+    "region_key": "serambagiantimur",
+    "spse_url": "https://spse.inaproc.id/serambagiantimurkab",
+    "agency_name": "Kab. SERAM BAGIAN TIMUR",
+    "is_active": true
+  },
+  {
+    "region_key": "ambon",
+    "spse_url": "https://spse.inaproc.id/ambonkota",
+    "agency_name": "Kota AMBON",
+    "is_active": true
+  },
+  {
+    "region_key": "tual",
+    "spse_url": "https://spse.inaproc.id/tualkota",
+    "agency_name": "Kota TUAL",
+    "is_active": true
+  },
+  {
+    "region_key": "halmaherabarat",
+    "spse_url": "https://spse.inaproc.id/halmaherabaratkab",
+    "agency_name": "Kab. HALMAHERA BARAT",
+    "is_active": true
+  },
+  {
+    "region_key": "halmaheraselatan",
+    "spse_url": "https://spse.inaproc.id/halmaheraselatankab",
+    "agency_name": "Kab. HALMAHERA SELATAN",
+    "is_active": true
+  },
+  {
+    "region_key": "halmaheratengah",
+    "spse_url": "https://spse.inaproc.id/halmaheratengahkab",
+    "agency_name": "Kab. HALMAHERA TENGAH",
+    "is_active": true
+  },
+  {
+    "region_key": "halmaheratimur",
+    "spse_url": "https://spse.inaproc.id/halmaheratimurkab",
+    "agency_name": "Kab. HALMAHERA TIMUR",
+    "is_active": true
+  },
+  {
+    "region_key": "halmaherautara",
+    "spse_url": "https://spse.inaproc.id/halmaherautarakab",
+    "agency_name": "Kab. HALMAHERA UTARA",
+    "is_active": true
+  },
+  {
+    "region_key": "kepulauansula",
+    "spse_url": "https://spse.inaproc.id/kepulauansulakab",
+    "agency_name": "Kab. KEPULAUAN SULA",
+    "is_active": true
+  },
+  {
+    "region_key": "pulaumorotai",
+    "spse_url": "https://spse.inaproc.id/pulaumorotaikab",
+    "agency_name": "Kab. PULAU MOROTAI",
+    "is_active": true
+  },
+  {
+    "region_key": "ternate",
+    "spse_url": "https://spse.inaproc.id/ternatekota",
+    "agency_name": "Kota TERNATE",
+    "is_active": true
+  },
+  {
+    "region_key": "tidorekepulauan",
+    "spse_url": "https://spse.inaproc.id/tidorekepulauankota",
+    "agency_name": "Kota TIDORE KEPULAUAN",
+    "is_active": true
+  },
+  {
+    "region_key": "bima",
+    "spse_url": "https://spse.inaproc.id/bimakab",
+    "agency_name": "Kab. BIMA",
+    "is_active": true
+  },
+  {
+    "region_key": "dompu",
+    "spse_url": "https://spse.inaproc.id/dompukab",
+    "agency_name": "Kab. DOMPU",
+    "is_active": true
+  },
+  {
+    "region_key": "lombokbarat",
+    "spse_url": "https://spse.inaproc.id/lombokbaratkab",
+    "agency_name": "Kab. LOMBOK BARAT",
+    "is_active": true
+  },
+  {
+    "region_key": "lomboktengah",
+    "spse_url": "https://spse.inaproc.id/lomboktengahkab",
+    "agency_name": "Kab. LOMBOK TENGAH",
+    "is_active": true
+  },
+  {
+    "region_key": "lomboktimur",
+    "spse_url": "https://spse.inaproc.id/lomboktimurkab",
+    "agency_name": "Kab. LOMBOK TIMUR",
+    "is_active": true
+  },
+  {
+    "region_key": "lombokutara",
+    "spse_url": "https://spse.inaproc.id/lombokutarakab",
+    "agency_name": "Kab. LOMBOK UTARA",
+    "is_active": true
+  },
+  {
+    "region_key": "sumbawa",
+    "spse_url": "https://spse.inaproc.id/sumbawakab",
+    "agency_name": "Kab. SUMBAWA",
+    "is_active": true
+  },
+  {
+    "region_key": "sumbawabarat",
+    "spse_url": "https://spse.inaproc.id/sumbawabaratkab",
+    "agency_name": "Kab. SUMBAWA BARAT",
+    "is_active": true
+  },
+  {
+    "region_key": "bima",
+    "spse_url": "https://spse.inaproc.id/bimakota",
+    "agency_name": "Kota BIMA",
+    "is_active": true
+  },
+  {
+    "region_key": "mataram",
+    "spse_url": "https://spse.inaproc.id/mataramkota",
+    "agency_name": "Kota MATARAM",
+    "is_active": true
+  },
+  {
+    "region_key": "alor",
+    "spse_url": "https://spse.inaproc.id/alorkab",
+    "agency_name": "Kab. ALOR",
+    "is_active": true
+  },
+  {
+    "region_key": "belu",
+    "spse_url": "https://spse.inaproc.id/belukab",
+    "agency_name": "Kab. BELU",
+    "is_active": true
+  },
+  {
+    "region_key": "ende",
+    "spse_url": "https://spse.inaproc.id/endekab",
+    "agency_name": "Kab. ENDE",
+    "is_active": true
+  },
+  {
+    "region_key": "florestimur",
+    "spse_url": "https://spse.inaproc.id/florestimurkab",
+    "agency_name": "Kab. FLORES TIMUR",
+    "is_active": true
+  },
+  {
+    "region_key": "kupang",
+    "spse_url": "https://spse.inaproc.id/kupangkab",
+    "agency_name": "Kab. KUPANG",
+    "is_active": true
+  },
+  {
+    "region_key": "lembata",
+    "spse_url": "https://spse.inaproc.id/lembatakab",
+    "agency_name": "Kab. LEMBATA",
+    "is_active": true
+  },
+  {
+    "region_key": "malaka",
+    "spse_url": "https://spse.inaproc.id/malakakab",
+    "agency_name": "Kab. MALAKA",
+    "is_active": true
+  },
+  {
+    "region_key": "manggarai",
+    "spse_url": "https://spse.inaproc.id/manggaraikab",
+    "agency_name": "Kab. MANGGARAI",
+    "is_active": true
+  },
+  {
+    "region_key": "manggaraibarat",
+    "spse_url": "https://spse.inaproc.id/manggaraibaratkab",
+    "agency_name": "Kab. MANGGARAI BARAT",
+    "is_active": true
+  },
+  {
+    "region_key": "manggaraitimur",
+    "spse_url": "https://spse.inaproc.id/manggaraitimurkab",
+    "agency_name": "Kab. MANGGARAI TIMUR",
+    "is_active": true
+  },
+  {
+    "region_key": "nagekeo",
+    "spse_url": "https://spse.inaproc.id/nagekeokab",
+    "agency_name": "Kab. NAGEKEO",
+    "is_active": true
+  },
+  {
+    "region_key": "ngada",
+    "spse_url": "https://spse.inaproc.id/ngadakab",
+    "agency_name": "Kab. NGADA",
+    "is_active": true
+  },
+  {
+    "region_key": "saburaijua",
+    "spse_url": "https://spse.inaproc.id/saburaijuakab",
+    "agency_name": "Kab. SABU RAIJUA",
+    "is_active": true
+  },
+  {
+    "region_key": "sikka",
+    "spse_url": "https://spse.inaproc.id/sikkakab",
+    "agency_name": "Kab. SIKKA",
+    "is_active": true
+  },
+  {
+    "region_key": "sumbabarat",
+    "spse_url": "https://spse.inaproc.id/sumbabaratkab",
+    "agency_name": "Kab. SUMBA BARAT",
+    "is_active": true
+  },
+  {
+    "region_key": "sumbabaratdaya",
+    "spse_url": "https://spse.inaproc.id/sumbabaratdayakab",
+    "agency_name": "Kab. SUMBA BARAT DAYA",
+    "is_active": true
+  },
+  {
+    "region_key": "sumbatengah",
+    "spse_url": "https://spse.inaproc.id/sumbatengahkab",
+    "agency_name": "Kab. SUMBA TENGAH",
+    "is_active": true
+  },
+  {
+    "region_key": "sumbatimur",
+    "spse_url": "https://spse.inaproc.id/sumbatimurkab",
+    "agency_name": "Kab. SUMBA TIMUR",
+    "is_active": true
+  },
+  {
+    "region_key": "timortengahselatan",
+    "spse_url": "https://spse.inaproc.id/timortengahselatankab",
+    "agency_name": "Kab. TIMOR TENGAH SELATAN",
+    "is_active": true
+  },
+  {
+    "region_key": "timortengahutara",
+    "spse_url": "https://spse.inaproc.id/timortengahutarakab",
+    "agency_name": "Kab. TIMOR TENGAH UTARA",
+    "is_active": true
+  },
+  {
+    "region_key": "kupang",
+    "spse_url": "https://spse.inaproc.id/kupangkota",
+    "agency_name": "Kota KUPANG",
+    "is_active": true
+  },
+  {
+    "region_key": "maybrat",
+    "spse_url": "https://spse.inaproc.id/maybratkab",
+    "agency_name": "Kab. MAYBRAT",
+    "is_active": true
+  },
+  {
+    "region_key": "rajaampat",
+    "spse_url": "https://spse.inaproc.id/rajaampatkab",
+    "agency_name": "Kab. RAJA AMPAT",
+    "is_active": true
+  },
+  {
+    "region_key": "sorong",
+    "spse_url": "https://spse.inaproc.id/sorongkab",
+    "agency_name": "Kab. SORONG",
+    "is_active": true
+  },
+  {
+    "region_key": "sorongselatan",
+    "spse_url": "https://spse.inaproc.id/sorongselatankab",
+    "agency_name": "Kab. SORONG SELATAN",
+    "is_active": true
+  },
+  {
+    "region_key": "tambrauw",
+    "spse_url": "https://spse.inaproc.id/tambrauwkab",
+    "agency_name": "Kab. TAMBRAUW",
+    "is_active": true
+  },
+  {
+    "region_key": "sorong",
+    "spse_url": "https://spse.inaproc.id/sorongkota",
+    "agency_name": "Kota SORONG",
+    "is_active": true
+  },
+  {
+    "region_key": "fakfak",
+    "spse_url": "https://spse.inaproc.id/fakfakkab",
+    "agency_name": "Kab. FAK FAK",
+    "is_active": true
+  },
+  {
+    "region_key": "kaimana",
+    "spse_url": "https://spse.inaproc.id/kaimanakab",
+    "agency_name": "Kab. KAIMANA",
+    "is_active": true
+  },
+  {
+    "region_key": "manokwari",
+    "spse_url": "https://spse.inaproc.id/manokwarikab",
+    "agency_name": "Kab. MANOKWARI",
+    "is_active": true
+  },
+  {
+    "region_key": "manokwariselatan",
+    "spse_url": "https://spse.inaproc.id/manokwariselatankab",
+    "agency_name": "Kab. MANOKWARI SELATAN",
+    "is_active": true
+  },
+  {
+    "region_key": "pegununganarfak",
+    "spse_url": "https://spse.inaproc.id/pegununganarfakkab",
+    "agency_name": "Kab. PEGUNUNGAN ARFAK",
+    "is_active": true
+  },
+  {
+    "region_key": "telukbintuni",
+    "spse_url": "https://spse.inaproc.id/telukbintunikab",
+    "agency_name": "Kab. TELUK BINTUNI",
+    "is_active": true
+  },
+  {
+    "region_key": "telukwondama",
+    "spse_url": "https://spse.inaproc.id/telukwondamakab",
+    "agency_name": "Kab. TELUK WONDAMA",
+    "is_active": true
+  },
+  {
+    "region_key": "biaknumfor",
+    "spse_url": "https://spse.inaproc.id/biaknumforkab",
+    "agency_name": "Kab. BIAK NUMFOR",
+    "is_active": true
+  },
+  {
+    "region_key": "jayapura",
+    "spse_url": "https://spse.inaproc.id/jayapurakab",
+    "agency_name": "Kab. JAYAPURA",
+    "is_active": true
+  },
+  {
+    "region_key": "keerom",
+    "spse_url": "https://spse.inaproc.id/keeromkab",
+    "agency_name": "Kab. KEEROM",
+    "is_active": true
+  },
+  {
+    "region_key": "kepulauanyapen",
+    "spse_url": "https://spse.inaproc.id/kepulauanyapenkab",
+    "agency_name": "Kab. KEPULAUAN YAPEN",
+    "is_active": true
+  },
+  {
+    "region_key": "mamberamoraya",
+    "spse_url": "https://spse.inaproc.id/mamberamorayakab",
+    "agency_name": "Kab. MAMBERAMO RAYA",
+    "is_active": true
+  },
+  {
+    "region_key": "sarmi",
+    "spse_url": "https://spse.inaproc.id/sarmikab",
+    "agency_name": "Kab. SARMI",
+    "is_active": true
+  },
+  {
+    "region_key": "supiori",
+    "spse_url": "https://spse.inaproc.id/supiorikab",
+    "agency_name": "Kab. SUPIORI",
+    "is_active": true
+  },
+  {
+    "region_key": "waropen",
+    "spse_url": "https://spse.inaproc.id/waropenkab",
+    "agency_name": "Kab. WAROPEN",
+    "is_active": true
+  },
+  {
+    "region_key": "jayapura",
+    "spse_url": "https://spse.inaproc.id/jayapurakota",
+    "agency_name": "Kota JAYAPURA",
+    "is_active": true
+  },
+  {
+    "region_key": "jayawijaya",
+    "spse_url": "https://spse.inaproc.id/jayawijayakab",
+    "agency_name": "Kab. JAYAWIJAYA",
+    "is_active": true
+  },
+  {
+    "region_key": "lannyjaya",
+    "spse_url": "https://spse.inaproc.id/lannyjayakab",
+    "agency_name": "Kab. LANNY JAYA",
+    "is_active": true
+  },
+  {
+    "region_key": "mamberamotengah",
+    "spse_url": "https://spse.inaproc.id/mamberamotengahkab",
+    "agency_name": "Kab. MAMBERAMO TENGAH",
+    "is_active": true
+  },
+  {
+    "region_key": "nduga",
+    "spse_url": "https://spse.inaproc.id/ndugakab",
+    "agency_name": "Kab. NDUGA",
+    "is_active": true
+  },
+  {
+    "region_key": "pegununganbintang",
+    "spse_url": "https://spse.inaproc.id/pegununganbintangkab",
+    "agency_name": "Kab. PEGUNUNGAN BINTANG",
+    "is_active": true
+  },
+  {
+    "region_key": "tolikara",
+    "spse_url": "https://spse.inaproc.id/tolikarakab",
+    "agency_name": "Kab. TOLIKARA",
+    "is_active": true
+  },
+  {
+    "region_key": "yahukimo",
+    "spse_url": "https://spse.inaproc.id/yahukimokab",
+    "agency_name": "Kab. YAHUKIMO",
+    "is_active": true
+  },
+  {
+    "region_key": "yalimo",
+    "spse_url": "https://spse.inaproc.id/yalimokab",
+    "agency_name": "Kab. YALIMO",
+    "is_active": true
+  },
+  {
+    "region_key": "asmat",
+    "spse_url": "https://spse.inaproc.id/asmatkab",
+    "agency_name": "Kab. ASMAT",
+    "is_active": true
+  },
+  {
+    "region_key": "bovendigoel",
+    "spse_url": "https://spse.inaproc.id/bovendigoelkab",
+    "agency_name": "Kab. BOVEN DIGOEL",
+    "is_active": true
+  },
+  {
+    "region_key": "mappi",
+    "spse_url": "https://spse.inaproc.id/mappikab",
+    "agency_name": "Kab. MAPPI",
+    "is_active": true
+  },
+  {
+    "region_key": "merauke",
+    "spse_url": "https://spse.inaproc.id/meraukekab",
+    "agency_name": "Kab. MERAUKE",
+    "is_active": true
+  },
+  {
+    "region_key": "deiyai",
+    "spse_url": "https://spse.inaproc.id/deiyaikab",
+    "agency_name": "Kab. DEIYAI",
+    "is_active": true
+  },
+  {
+    "region_key": "dogiyai",
+    "spse_url": "https://spse.inaproc.id/dogiyaikab",
+    "agency_name": "Kab. DOGIYAI",
+    "is_active": true
+  },
+  {
+    "region_key": "intanjaya",
+    "spse_url": "https://spse.inaproc.id/intanjayakab",
+    "agency_name": "Kab. INTAN JAYA",
+    "is_active": true
+  },
+  {
+    "region_key": "mimika",
+    "spse_url": "https://spse.inaproc.id/mimikakab",
+    "agency_name": "Kab. MIMIKA",
+    "is_active": true
+  },
+  {
+    "region_key": "nabire",
+    "spse_url": "https://spse.inaproc.id/nabirekab",
+    "agency_name": "Kab. NABIRE",
+    "is_active": true
+  },
+  {
+    "region_key": "paniai",
+    "spse_url": "https://spse.inaproc.id/paniaikab",
+    "agency_name": "Kab. PANIAI",
+    "is_active": true
+  },
+  {
+    "region_key": "puncak",
+    "spse_url": "https://spse.inaproc.id/puncakkab",
+    "agency_name": "Kab. PUNCAK",
+    "is_active": true
+  },
+  {
+    "region_key": "puncakjaya",
+    "spse_url": "https://spse.inaproc.id/puncakjayakab",
+    "agency_name": "Kab. PUNCAK JAYA",
+    "is_active": true
+  },
+  {
+    "region_key": "bengkalis",
+    "spse_url": "https://spse.inaproc.id/bengkaliskab",
+    "agency_name": "Kab. BENGKALIS",
+    "is_active": true
+  },
+  {
+    "region_key": "indragirihilir",
+    "spse_url": "https://spse.inaproc.id/indragirihilirkab",
+    "agency_name": "Kab. INDRAGIRI HILIR",
+    "is_active": true
+  },
+  {
+    "region_key": "indragirihulu",
+    "spse_url": "https://spse.inaproc.id/indragirihulukab",
+    "agency_name": "Kab. INDRAGIRI HULU",
+    "is_active": true
+  },
+  {
+    "region_key": "kampar",
+    "spse_url": "https://spse.inaproc.id/kamparkab",
+    "agency_name": "Kab. KAMPAR",
+    "is_active": true
+  },
+  {
+    "region_key": "kuantansingingi",
+    "spse_url": "https://spse.inaproc.id/kuantansingingikab",
+    "agency_name": "Kab. KUANTAN SINGINGI",
+    "is_active": true
+  },
+  {
+    "region_key": "pelalawan",
+    "spse_url": "https://spse.inaproc.id/pelalawankab",
+    "agency_name": "Kab. PELALAWAN",
+    "is_active": true
+  },
+  {
+    "region_key": "rokanhilir",
+    "spse_url": "https://spse.inaproc.id/rokanhilirkab",
+    "agency_name": "Kab. ROKAN HILIR",
+    "is_active": true
+  },
+  {
+    "region_key": "rokanhulu",
+    "spse_url": "https://spse.inaproc.id/rokanhulukab",
+    "agency_name": "Kab. ROKAN HULU",
+    "is_active": true
+  },
+  {
+    "region_key": "siak",
+    "spse_url": "https://spse.inaproc.id/siakkab",
+    "agency_name": "Kab. SIAK",
+    "is_active": true
+  },
+  {
+    "region_key": "dumai",
+    "spse_url": "https://spse.inaproc.id/dumaikota",
+    "agency_name": "Kota DUMAI",
+    "is_active": true
+  },
+  {
+    "region_key": "pekanbaru",
+    "spse_url": "https://spse.inaproc.id/pekanbarukota",
+    "agency_name": "Kota PEKANBARU",
+    "is_active": true
+  },
+  {
+    "region_key": "majene",
+    "spse_url": "https://spse.inaproc.id/majenekab",
+    "agency_name": "Kab. MAJENE",
+    "is_active": true
+  },
+  {
+    "region_key": "mamasa",
+    "spse_url": "https://spse.inaproc.id/mamasakab",
+    "agency_name": "Kab. MAMASA",
+    "is_active": true
+  },
+  {
+    "region_key": "mamuju",
+    "spse_url": "https://spse.inaproc.id/mamujukab",
+    "agency_name": "Kab. MAMUJU",
+    "is_active": true
+  },
+  {
+    "region_key": "mamujutengah",
+    "spse_url": "https://spse.inaproc.id/mamujutengahkab",
+    "agency_name": "Kab. MAMUJU TENGAH",
+    "is_active": true
+  },
+  {
+    "region_key": "pasangkayu",
+    "spse_url": "https://spse.inaproc.id/pasangkayukab",
+    "agency_name": "Kab. PASANGKAYU",
+    "is_active": true
+  },
+  {
+    "region_key": "polewalimandar",
+    "spse_url": "https://spse.inaproc.id/polewalimandarkab",
+    "agency_name": "Kab. POLEWALI MANDAR",
+    "is_active": true
+  },
+  {
+    "region_key": "bantaeng",
+    "spse_url": "https://spse.inaproc.id/bantaengkab",
+    "agency_name": "Kab. BANTAENG",
+    "is_active": true
+  },
+  {
+    "region_key": "barru",
+    "spse_url": "https://spse.inaproc.id/barrukab",
+    "agency_name": "Kab. BARRU",
+    "is_active": true
+  },
+  {
+    "region_key": "bone",
+    "spse_url": "https://spse.inaproc.id/bonekab",
+    "agency_name": "Kab. BONE",
+    "is_active": true
+  },
+  {
+    "region_key": "bulukumba",
+    "spse_url": "https://spse.inaproc.id/bulukumbakab",
+    "agency_name": "Kab. BULUKUMBA",
+    "is_active": true
+  },
+  {
+    "region_key": "enrekang",
+    "spse_url": "https://spse.inaproc.id/enrekangkab",
+    "agency_name": "Kab. ENREKANG",
+    "is_active": true
+  },
+  {
+    "region_key": "gowa",
+    "spse_url": "https://spse.inaproc.id/gowakab",
+    "agency_name": "Kab. GOWA",
+    "is_active": true
+  },
+  {
+    "region_key": "jeneponto",
+    "spse_url": "https://spse.inaproc.id/jenepontokab",
+    "agency_name": "Kab. JENEPONTO",
+    "is_active": true
+  },
+  {
+    "region_key": "luwu",
+    "spse_url": "https://spse.inaproc.id/luwukab",
+    "agency_name": "Kab. LUWU",
+    "is_active": true
+  },
+  {
+    "region_key": "luwutimur",
+    "spse_url": "https://spse.inaproc.id/luwutimurkab",
+    "agency_name": "Kab. LUWU TIMUR",
+    "is_active": true
+  },
+  {
+    "region_key": "luwuutara",
+    "spse_url": "https://spse.inaproc.id/luwuutarakab",
+    "agency_name": "Kab. LUWU UTARA",
+    "is_active": true
+  },
+  {
+    "region_key": "maros",
+    "spse_url": "https://spse.inaproc.id/maroskab",
+    "agency_name": "Kab. MAROS",
+    "is_active": true
+  },
+  {
+    "region_key": "pangkajenedankepulauan",
+    "spse_url": "https://spse.inaproc.id/pangkajenedankepulauankab",
+    "agency_name": "Kab. PANGKAJENE DAN KEPULAUAN",
+    "is_active": true
+  },
+  {
+    "region_key": "pinrang",
+    "spse_url": "https://spse.inaproc.id/pinrangkab",
+    "agency_name": "Kab. PINRANG",
+    "is_active": true
+  },
+  {
+    "region_key": "sidenrengrappang",
+    "spse_url": "https://spse.inaproc.id/sidenrengrappangkab",
+    "agency_name": "Kab. SIDENRENG RAPPANG",
+    "is_active": true
+  },
+  {
+    "region_key": "sinjai",
+    "spse_url": "https://spse.inaproc.id/sinjaikab",
+    "agency_name": "Kab. SINJAI",
+    "is_active": true
+  },
+  {
+    "region_key": "soppeng",
+    "spse_url": "https://spse.inaproc.id/soppengkab",
+    "agency_name": "Kab. SOPPENG",
+    "is_active": true
+  },
+  {
+    "region_key": "takalar",
+    "spse_url": "https://spse.inaproc.id/takalarkab",
+    "agency_name": "Kab. TAKALAR",
+    "is_active": true
+  },
+  {
+    "region_key": "tanatoraja",
+    "spse_url": "https://spse.inaproc.id/tanatorajakab",
+    "agency_name": "Kab. TANA TORAJA",
+    "is_active": true
+  },
+  {
+    "region_key": "torajautara",
+    "spse_url": "https://spse.inaproc.id/torajautarakab",
+    "agency_name": "Kab. TORAJA UTARA",
+    "is_active": true
+  },
+  {
+    "region_key": "wajo",
+    "spse_url": "https://spse.inaproc.id/wajokab",
+    "agency_name": "Kab. WAJO",
+    "is_active": true
+  },
+  {
+    "region_key": "makassar",
+    "spse_url": "https://spse.inaproc.id/makassarkota",
+    "agency_name": "Kota MAKASSAR",
+    "is_active": true
+  },
+  {
+    "region_key": "palopo",
+    "spse_url": "https://spse.inaproc.id/palopokota",
+    "agency_name": "Kota PALOPO",
+    "is_active": true
+  },
+  {
+    "region_key": "parepare",
+    "spse_url": "https://spse.inaproc.id/pareparekota",
+    "agency_name": "Kota PAREPARE",
+    "is_active": true
+  },
+  {
+    "region_key": "banggai",
+    "spse_url": "https://spse.inaproc.id/banggaikab",
+    "agency_name": "Kab. BANGGAI",
+    "is_active": true
+  },
+  {
+    "region_key": "banggaikepulauan",
+    "spse_url": "https://spse.inaproc.id/banggaikepulauankab",
+    "agency_name": "Kab. BANGGAI KEPULAUAN",
+    "is_active": true
+  },
+  {
+    "region_key": "banggailaut",
+    "spse_url": "https://spse.inaproc.id/banggailautkab",
+    "agency_name": "Kab. BANGGAI LAUT",
+    "is_active": true
+  },
+  {
+    "region_key": "buol",
+    "spse_url": "https://spse.inaproc.id/buolkab",
+    "agency_name": "Kab. BUOL",
+    "is_active": true
+  },
+  {
+    "region_key": "morowali",
+    "spse_url": "https://spse.inaproc.id/morowalikab",
+    "agency_name": "Kab. MOROWALI",
+    "is_active": true
+  },
+  {
+    "region_key": "morowaliutara",
+    "spse_url": "https://spse.inaproc.id/morowaliutarakab",
+    "agency_name": "Kab. MOROWALI UTARA",
+    "is_active": true
+  },
+  {
+    "region_key": "parigimoutong",
+    "spse_url": "https://spse.inaproc.id/parigimoutongkab",
+    "agency_name": "Kab. PARIGI MOUTONG",
+    "is_active": true
+  },
+  {
+    "region_key": "poso",
+    "spse_url": "https://spse.inaproc.id/posokab",
+    "agency_name": "Kab. POSO",
+    "is_active": true
+  },
+  {
+    "region_key": "sigi",
+    "spse_url": "https://spse.inaproc.id/sigikab",
+    "agency_name": "Kab. SIGI",
+    "is_active": true
+  },
+  {
+    "region_key": "tojounauna",
+    "spse_url": "https://spse.inaproc.id/tojounaunakab",
+    "agency_name": "Kab. TOJO UNA UNA",
+    "is_active": true
+  },
+  {
+    "region_key": "tolitoli",
+    "spse_url": "https://spse.inaproc.id/tolitolikab",
+    "agency_name": "Kab. TOLI TOLI",
+    "is_active": true
+  },
+  {
+    "region_key": "palu",
+    "spse_url": "https://spse.inaproc.id/palukota",
+    "agency_name": "Kota PALU",
+    "is_active": true
+  },
+  {
+    "region_key": "bombana",
+    "spse_url": "https://spse.inaproc.id/bombanakab",
+    "agency_name": "Kab. BOMBANA",
+    "is_active": true
+  },
+  {
+    "region_key": "buton",
+    "spse_url": "https://spse.inaproc.id/butonkab",
+    "agency_name": "Kab. BUTON",
+    "is_active": true
+  },
+  {
+    "region_key": "butonselatan",
+    "spse_url": "https://spse.inaproc.id/butonselatankab",
+    "agency_name": "Kab. BUTON SELATAN",
+    "is_active": true
+  },
+  {
+    "region_key": "butontengah",
+    "spse_url": "https://spse.inaproc.id/butontengahkab",
+    "agency_name": "Kab. BUTON TENGAH",
+    "is_active": true
+  },
+  {
+    "region_key": "butonutara",
+    "spse_url": "https://spse.inaproc.id/butonutarakab",
+    "agency_name": "Kab. BUTON UTARA",
+    "is_active": true
+  },
+  {
+    "region_key": "kolaka",
+    "spse_url": "https://spse.inaproc.id/kolakakab",
+    "agency_name": "Kab. KOLAKA",
+    "is_active": true
+  },
+  {
+    "region_key": "kolakatimur",
+    "spse_url": "https://spse.inaproc.id/kolakatimurkab",
+    "agency_name": "Kab. KOLAKA TIMUR",
+    "is_active": true
+  },
+  {
+    "region_key": "kolakautara",
+    "spse_url": "https://spse.inaproc.id/kolakautarakab",
+    "agency_name": "Kab. KOLAKA UTARA",
+    "is_active": true
+  },
+  {
+    "region_key": "konawe",
+    "spse_url": "https://spse.inaproc.id/konawekab",
+    "agency_name": "Kab. KONAWE",
+    "is_active": true
+  },
+  {
+    "region_key": "konawekepulauan",
+    "spse_url": "https://spse.inaproc.id/konawekepulauankab",
+    "agency_name": "Kab. KONAWE KEPULAUAN",
+    "is_active": true
+  },
+  {
+    "region_key": "konaweselatan",
+    "spse_url": "https://spse.inaproc.id/konaweselatankab",
+    "agency_name": "Kab. KONAWE SELATAN",
+    "is_active": true
+  },
+  {
+    "region_key": "konaweutara",
+    "spse_url": "https://spse.inaproc.id/konaweutarakab",
+    "agency_name": "Kab. KONAWE UTARA",
+    "is_active": true
+  },
+  {
+    "region_key": "muna",
+    "spse_url": "https://spse.inaproc.id/munakab",
+    "agency_name": "Kab. MUNA",
+    "is_active": true
+  },
+  {
+    "region_key": "munabarat",
+    "spse_url": "https://spse.inaproc.id/munabaratkab",
+    "agency_name": "Kab. MUNA BARAT",
+    "is_active": true
+  },
+  {
+    "region_key": "wakatobi",
+    "spse_url": "https://spse.inaproc.id/wakatobikab",
+    "agency_name": "Kab. WAKATOBI",
+    "is_active": true
+  },
+  {
+    "region_key": "baubau",
+    "spse_url": "https://spse.inaproc.id/baubaukota",
+    "agency_name": "Kota BAU BAU",
+    "is_active": true
+  },
+  {
+    "region_key": "kendari",
+    "spse_url": "https://spse.inaproc.id/kendarikota",
+    "agency_name": "Kota KENDARI",
+    "is_active": true
+  },
+  {
+    "region_key": "bolaangmongondowselatan",
+    "spse_url": "https://spse.inaproc.id/bolaangmongondowselatankab",
+    "agency_name": "Kab. BOLAANG MONGONDOW SELATAN",
+    "is_active": true
+  },
+  {
+    "region_key": "bolaangmongondowtimur",
+    "spse_url": "https://spse.inaproc.id/bolaangmongondowtimurkab",
+    "agency_name": "Kab. BOLAANG MONGONDOW TIMUR",
+    "is_active": true
+  },
+  {
+    "region_key": "bolaangmongondowutara",
+    "spse_url": "https://spse.inaproc.id/bolaangmongondowutarakab",
+    "agency_name": "Kab. BOLAANG MONGONDOW UTARA",
+    "is_active": true
+  },
+  {
+    "region_key": "kepulauantalaud",
+    "spse_url": "https://spse.inaproc.id/kepulauantalaudkab",
+    "agency_name": "Kab. KEPULAUAN TALAUD",
+    "is_active": true
+  },
+  {
+    "region_key": "minahasa",
+    "spse_url": "https://spse.inaproc.id/minahasakab",
+    "agency_name": "Kab. MINAHASA",
+    "is_active": true
+  },
+  {
+    "region_key": "minahasaselatan",
+    "spse_url": "https://spse.inaproc.id/minahasaselatankab",
+    "agency_name": "Kab. MINAHASA SELATAN",
+    "is_active": true
+  },
+  {
+    "region_key": "minahasatenggara",
+    "spse_url": "https://spse.inaproc.id/minahasatenggarakab",
+    "agency_name": "Kab. MINAHASA TENGGARA",
+    "is_active": true
+  },
+  {
+    "region_key": "minahasautara",
+    "spse_url": "https://spse.inaproc.id/minahasautarakab",
+    "agency_name": "Kab. MINAHASA UTARA",
+    "is_active": true
+  },
+  {
+    "region_key": "bitung",
+    "spse_url": "https://spse.inaproc.id/bitungkota",
+    "agency_name": "Kota BITUNG",
+    "is_active": true
+  },
+  {
+    "region_key": "kotamobagu",
+    "spse_url": "https://spse.inaproc.id/kotamobagukota",
+    "agency_name": "Kota KOTAMOBAGU",
+    "is_active": true
+  },
+  {
+    "region_key": "manado",
+    "spse_url": "https://spse.inaproc.id/manadokota",
+    "agency_name": "Kota MANADO",
+    "is_active": true
+  },
+  {
+    "region_key": "tomohon",
+    "spse_url": "https://spse.inaproc.id/tomohonkota",
+    "agency_name": "Kota TOMOHON",
+    "is_active": true
+  },
+  {
+    "region_key": "agam",
+    "spse_url": "https://spse.inaproc.id/agamkab",
+    "agency_name": "Kab. AGAM",
+    "is_active": true
+  },
+  {
+    "region_key": "dharmasraya",
+    "spse_url": "https://spse.inaproc.id/dharmasrayakab",
+    "agency_name": "Kab. DHARMASRAYA",
+    "is_active": true
+  },
+  {
+    "region_key": "kepulauanmentawai",
+    "spse_url": "https://spse.inaproc.id/kepulauanmentawaikab",
+    "agency_name": "Kab. KEPULAUAN MENTAWAI",
+    "is_active": true
+  },
+  {
+    "region_key": "limapuluhkota",
+    "spse_url": "https://spse.inaproc.id/limapuluhkotakab",
+    "agency_name": "Kab. LIMA PULUH KOTA",
+    "is_active": true
+  },
+  {
+    "region_key": "padangpariaman",
+    "spse_url": "https://spse.inaproc.id/padangpariamankab",
+    "agency_name": "Kab. PADANG PARIAMAN",
+    "is_active": true
+  },
+  {
+    "region_key": "pasaman",
+    "spse_url": "https://spse.inaproc.id/pasamankab",
+    "agency_name": "Kab. PASAMAN",
+    "is_active": true
+  },
+  {
+    "region_key": "pasamanbarat",
+    "spse_url": "https://spse.inaproc.id/pasamanbaratkab",
+    "agency_name": "Kab. PASAMAN BARAT",
+    "is_active": true
+  },
+  {
+    "region_key": "pesisirselatan",
+    "spse_url": "https://spse.inaproc.id/pesisirselatankab",
+    "agency_name": "Kab. PESISIR SELATAN",
+    "is_active": true
+  },
+  {
+    "region_key": "sijunjung",
+    "spse_url": "https://spse.inaproc.id/sijunjungkab",
+    "agency_name": "Kab. SIJUNJUNG",
+    "is_active": true
+  },
+  {
+    "region_key": "solok",
+    "spse_url": "https://spse.inaproc.id/solokkab",
+    "agency_name": "Kab. SOLOK",
+    "is_active": true
+  },
+  {
+    "region_key": "solokselatan",
+    "spse_url": "https://spse.inaproc.id/solokselatankab",
+    "agency_name": "Kab. SOLOK SELATAN",
+    "is_active": true
+  },
+  {
+    "region_key": "tanahdatar",
+    "spse_url": "https://spse.inaproc.id/tanahdatarkab",
+    "agency_name": "Kab. TANAH DATAR",
+    "is_active": true
+  },
+  {
+    "region_key": "bukittinggi",
+    "spse_url": "https://spse.inaproc.id/bukittinggikota",
+    "agency_name": "Kota BUKIT TINGGI",
+    "is_active": true
+  },
+  {
+    "region_key": "padang",
+    "spse_url": "https://spse.inaproc.id/padangkota",
+    "agency_name": "Kota PADANG",
+    "is_active": true
+  },
+  {
+    "region_key": "padangpanjang",
+    "spse_url": "https://spse.inaproc.id/padangpanjangkota",
+    "agency_name": "Kota PADANG PANJANG",
+    "is_active": true
+  },
+  {
+    "region_key": "pariaman",
+    "spse_url": "https://spse.inaproc.id/pariamankota",
+    "agency_name": "Kota PARIAMAN",
+    "is_active": true
+  },
+  {
+    "region_key": "payakumbuh",
+    "spse_url": "https://spse.inaproc.id/payakumbuhkota",
+    "agency_name": "Kota PAYAKUMBUH",
+    "is_active": true
+  },
+  {
+    "region_key": "sawahlunto",
+    "spse_url": "https://spse.inaproc.id/sawahluntokota",
+    "agency_name": "Kota SAWAHLUNTO",
+    "is_active": true
+  },
+  {
+    "region_key": "solok",
+    "spse_url": "https://spse.inaproc.id/solokkota",
+    "agency_name": "Kota SOLOK",
+    "is_active": true
+  },
+  {
+    "region_key": "banyuasin",
+    "spse_url": "https://spse.inaproc.id/banyuasinkab",
+    "agency_name": "Kab. BANYUASIN",
+    "is_active": true
+  },
+  {
+    "region_key": "empatlawang",
+    "spse_url": "https://spse.inaproc.id/empatlawangkab",
+    "agency_name": "Kab. EMPAT LAWANG",
+    "is_active": true
+  },
+  {
+    "region_key": "lahat",
+    "spse_url": "https://spse.inaproc.id/lahatkab",
+    "agency_name": "Kab. LAHAT",
+    "is_active": true
+  },
+  {
+    "region_key": "muaraenim",
+    "spse_url": "https://spse.inaproc.id/muaraenimkab",
+    "agency_name": "Kab. MUARA ENIM",
+    "is_active": true
+  },
+  {
+    "region_key": "musibanyuasin",
+    "spse_url": "https://spse.inaproc.id/musibanyuasinkab",
+    "agency_name": "Kab. MUSI BANYUASIN",
+    "is_active": true
+  },
+  {
+    "region_key": "musirawas",
+    "spse_url": "https://spse.inaproc.id/musirawaskab",
+    "agency_name": "Kab. MUSI RAWAS",
+    "is_active": true
+  },
+  {
+    "region_key": "musirawasutara",
+    "spse_url": "https://spse.inaproc.id/musirawasutarakab",
+    "agency_name": "Kab. MUSI RAWAS UTARA",
+    "is_active": true
+  },
+  {
+    "region_key": "oganilir",
+    "spse_url": "https://spse.inaproc.id/oganilirkab",
+    "agency_name": "Kab. OGAN ILIR",
+    "is_active": true
+  },
+  {
+    "region_key": "ogankomeringilir",
+    "spse_url": "https://spse.inaproc.id/ogankomeringilirkab",
+    "agency_name": "Kab. OGAN KOMERING ILIR",
+    "is_active": true
+  },
+  {
+    "region_key": "ogankomeringulu",
+    "spse_url": "https://spse.inaproc.id/ogankomeringulukab",
+    "agency_name": "Kab. OGAN KOMERING ULU",
+    "is_active": true
+  },
+  {
+    "region_key": "ogankomeringuluselatan",
+    "spse_url": "https://spse.inaproc.id/ogankomeringuluselatankab",
+    "agency_name": "Kab. OGAN KOMERING ULU SELATAN",
+    "is_active": true
+  },
+  {
+    "region_key": "ogankomeringulutimur",
+    "spse_url": "https://spse.inaproc.id/ogankomeringulutimurkab",
+    "agency_name": "Kab. OGAN KOMERING ULU TIMUR",
+    "is_active": true
+  },
+  {
+    "region_key": "penukalabablematangilir",
+    "spse_url": "https://spse.inaproc.id/penukalabablematangilirkab",
+    "agency_name": "Kab. PENUKAL ABAB LEMATANG ILIR",
+    "is_active": true
+  },
+  {
+    "region_key": "lubuklinggau",
+    "spse_url": "https://spse.inaproc.id/lubuklinggaukota",
+    "agency_name": "Kota LUBUK LINGGAU",
+    "is_active": true
+  },
+  {
+    "region_key": "pagaralam",
+    "spse_url": "https://spse.inaproc.id/pagaralamkota",
+    "agency_name": "Kota PAGAR ALAM",
+    "is_active": true
+  },
+  {
+    "region_key": "palembang",
+    "spse_url": "https://spse.inaproc.id/palembangkota",
+    "agency_name": "Kota PALEMBANG",
+    "is_active": true
+  },
+  {
+    "region_key": "prabumulih",
+    "spse_url": "https://spse.inaproc.id/prabumulihkota",
+    "agency_name": "Kota PRABUMULIH",
+    "is_active": true
+  },
+  {
+    "region_key": "asahan",
+    "spse_url": "https://spse.inaproc.id/asahankab",
+    "agency_name": "Kab. ASAHAN",
+    "is_active": true
+  },
+  {
+    "region_key": "batubara",
+    "spse_url": "https://spse.inaproc.id/batubarakab",
+    "agency_name": "Kab. BATU BARA",
+    "is_active": true
+  },
+  {
+    "region_key": "dairi",
+    "spse_url": "https://spse.inaproc.id/dairikab",
+    "agency_name": "Kab. DAIRI",
+    "is_active": true
+  },
+  {
+    "region_key": "deliserdang",
+    "spse_url": "https://spse.inaproc.id/deliserdangkab",
+    "agency_name": "Kab. DELI SERDANG",
+    "is_active": true
+  },
+  {
+    "region_key": "humbanghasundutan",
+    "spse_url": "https://spse.inaproc.id/humbanghasundutankab",
+    "agency_name": "Kab. HUMBANG HASUNDUTAN",
+    "is_active": true
+  },
+  {
+    "region_key": "karo",
+    "spse_url": "https://spse.inaproc.id/karokab",
+    "agency_name": "Kab. KARO",
+    "is_active": true
+  },
+  {
+    "region_key": "labuhanbatu",
+    "spse_url": "https://spse.inaproc.id/labuhanbatukab",
+    "agency_name": "Kab. LABUHANBATU",
+    "is_active": true
+  },
+  {
+    "region_key": "labuhanbatuselatan",
+    "spse_url": "https://spse.inaproc.id/labuhanbatuselatankab",
+    "agency_name": "Kab. LABUHANBATU SELATAN",
+    "is_active": true
+  },
+  {
+    "region_key": "labuhanbatuutara",
+    "spse_url": "https://spse.inaproc.id/labuhanbatuutarakab",
+    "agency_name": "Kab. LABUHANBATU UTARA",
+    "is_active": true
+  },
+  {
+    "region_key": "langkat",
+    "spse_url": "https://spse.inaproc.id/langkatkab",
+    "agency_name": "Kab. LANGKAT",
+    "is_active": true
+  },
+  {
+    "region_key": "mandailingnatal",
+    "spse_url": "https://spse.inaproc.id/mandailingnatalkab",
+    "agency_name": "Kab. MANDAILING NATAL",
+    "is_active": true
+  },
+  {
+    "region_key": "nias",
+    "spse_url": "https://spse.inaproc.id/niaskab",
+    "agency_name": "Kab. NIAS",
+    "is_active": true
+  },
+  {
+    "region_key": "niasbarat",
+    "spse_url": "https://spse.inaproc.id/niasbaratkab",
+    "agency_name": "Kab. NIAS BARAT",
+    "is_active": true
+  },
+  {
+    "region_key": "niasselatan",
+    "spse_url": "https://spse.inaproc.id/niasselatankab",
+    "agency_name": "Kab. NIAS SELATAN",
+    "is_active": true
+  },
+  {
+    "region_key": "niasutara",
+    "spse_url": "https://spse.inaproc.id/niasutarakab",
+    "agency_name": "Kab. NIAS UTARA",
+    "is_active": true
+  },
+  {
+    "region_key": "padanglawas",
+    "spse_url": "https://spse.inaproc.id/padanglawaskab",
+    "agency_name": "Kab. PADANG LAWAS",
+    "is_active": true
+  },
+  {
+    "region_key": "padanglawasutara",
+    "spse_url": "https://spse.inaproc.id/padanglawasutarakab",
+    "agency_name": "Kab. PADANG LAWAS UTARA",
+    "is_active": true
+  },
+  {
+    "region_key": "pakpakbharat",
+    "spse_url": "https://spse.inaproc.id/pakpakbharatkab",
+    "agency_name": "Kab. PAKPAK BHARAT",
+    "is_active": true
+  },
+  {
+    "region_key": "samosir",
+    "spse_url": "https://spse.inaproc.id/samosirkab",
+    "agency_name": "Kab. SAMOSIR",
+    "is_active": true
+  },
+  {
+    "region_key": "serdangbedagai",
+    "spse_url": "https://spse.inaproc.id/serdangbedagaikab",
+    "agency_name": "Kab. SERDANG BEDAGAI",
+    "is_active": true
+  },
+  {
+    "region_key": "simalungun",
+    "spse_url": "https://spse.inaproc.id/simalungunkab",
+    "agency_name": "Kab. SIMALUNGUN",
+    "is_active": true
+  },
+  {
+    "region_key": "tapanuliselatan",
+    "spse_url": "https://spse.inaproc.id/tapanuliselatankab",
+    "agency_name": "Kab. TAPANULI SELATAN",
+    "is_active": true
+  },
+  {
+    "region_key": "tapanulitengah",
+    "spse_url": "https://spse.inaproc.id/tapanulitengahkab",
+    "agency_name": "Kab. TAPANULI TENGAH",
+    "is_active": true
+  },
+  {
+    "region_key": "tapanuliutara",
+    "spse_url": "https://spse.inaproc.id/tapanuliutarakab",
+    "agency_name": "Kab. TAPANULI UTARA",
+    "is_active": true
+  },
+  {
+    "region_key": "binjai",
+    "spse_url": "https://spse.inaproc.id/binjaikota",
+    "agency_name": "Kota BINJAI",
+    "is_active": true
+  },
+  {
+    "region_key": "gunungsitoli",
+    "spse_url": "https://spse.inaproc.id/gunungsitolikota",
+    "agency_name": "Kota GUNUNGSITOLI",
+    "is_active": true
+  },
+  {
+    "region_key": "medan",
+    "spse_url": "https://spse.inaproc.id/medankota",
+    "agency_name": "Kota MEDAN",
+    "is_active": true
+  },
+  {
+    "region_key": "padangsidempuan",
+    "spse_url": "https://spse.inaproc.id/padangsidempuankota",
+    "agency_name": "Kota PADANG SIDEMPUAN",
+    "is_active": true
+  },
+  {
+    "region_key": "pematangsiantar",
+    "spse_url": "https://spse.inaproc.id/pematangsiantarkota",
+    "agency_name": "Kota PEMATANGSIANTAR",
+    "is_active": true
+  },
+  {
+    "region_key": "sibolga",
+    "spse_url": "https://spse.inaproc.id/sibolgakota",
+    "agency_name": "Kota SIBOLGA",
+    "is_active": true
+  },
+  {
+    "region_key": "tanjungbalai",
+    "spse_url": "https://spse.inaproc.id/tanjungbalaikota",
+    "agency_name": "Kota TANJUNG BALAI",
+    "is_active": true
+  },
+  {
+    "region_key": "tebingtinggi",
+    "spse_url": "https://spse.inaproc.id/tebingtinggikota",
+    "agency_name": "Kota TEBING TINGGI",
+    "is_active": true
+  }
+]

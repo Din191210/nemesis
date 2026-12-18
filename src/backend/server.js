@@ -1,5 +1,5 @@
-import fs from 'fs';
-import path from 'path';
+import fs from 'node:fs';
+import path from 'node:path';
 import { DATA_DIR, DB_PATH, PORT } from './config.js';
 import {
   hasApplicationSchema,
@@ -17,22 +17,32 @@ const db = openDatabase();
 
 function findLatestSqliteFile(filePaths) {
   return filePaths
-    .map((filePath) => ({
-      filePath,
-      modifiedAt: fs.statSync(filePath).mtimeMs,
-    }))
+    .map((filePath) => {
+      try {
+        return {
+          filePath,
+          modifiedAt: fs.statSync(filePath).mtimeMs,
+        };
+      } catch {
+        return null;
+      }
+    })
+    .filter(Boolean)
     .sort((left, right) => right.modifiedAt - left.modifiedAt)[0]?.filePath;
 }
 
 function listTransferFiles(directoryPath) {
-  if (!fs.existsSync(directoryPath)) {
+  try {
+    if (!fs.existsSync(directoryPath)) {
+      return [];
+    }
+    return fs
+      .readdirSync(directoryPath, { withFileTypes: true })
+      .filter((entry) => entry.isFile() && isImportableDatabaseFile(entry.name))
+      .map((entry) => path.resolve(directoryPath, entry.name));
+  } catch {
     return [];
   }
-
-  return fs
-    .readdirSync(directoryPath, { withFileTypes: true })
-    .filter((entry) => entry.isFile() && isImportableDatabaseFile(entry.name))
-    .map((entry) => path.resolve(directoryPath, entry.name));
 }
 
 const hasSchema = db
@@ -66,11 +76,11 @@ if (!hasSchema) {
 
   if (latestExport) {
     console.error(`Database dump files inside ${exportDir} are not loaded automatically.`);
-    console.error(`Import the latest export with: npm.cmd run db:import -- --in "${latestExport}"`);
+    console.error(`Import the latest export with: npm run db:import -- --in "${latestExport}"`);
   }
 
   console.error(
-    `Run "npm.cmd run db:reset" inside backend/ if you want to rebuild the database from seed data.`
+    `Run "npm run db:reset" inside backend/ if you want to rebuild the database from seed data.`
   );
   db.close();
   process.exit(1);
@@ -87,8 +97,86 @@ if (ensureOwnerMetricsCompatibility(db)) {
 db.exec(
   'CREATE INDEX IF NOT EXISTS idx_packages_owner_lookup ON packages(owner_type, owner_name);'
 );
+db.exec(
+  'CREATE INDEX IF NOT EXISTS idx_packages_severity_priority ON packages(severity, is_priority);'
+);
+db.exec(
+  'CREATE INDEX IF NOT EXISTS idx_packages_owner_name ON packages(owner_name);'
+);
+db.exec(
+  'CREATE INDEX IF NOT EXISTS idx_packages_budget ON packages(budget DESC);'
+);
+db.exec(
+  'CREATE INDEX IF NOT EXISTS idx_packages_owner_budget ON packages(owner_name, budget, is_priority);'
+);
+db.exec(
+  'CREATE INDEX IF NOT EXISTS idx_spse_executions_status ON spse_executions(status_eksekusi);'
+);
+db.exec(
+  'CREATE INDEX IF NOT EXISTS idx_blacklist_end_date ON inaproc_blacklist(end_date);'
+);
 
-const app = createApp(db);
+// ── FTS5 Full-Text Search Index ────────────────────────────────────────────
+const hasFts5 = db.prepare("SELECT 1 FROM sqlite_master WHERE type='table' AND name='packages_fts'").get();
+if (!hasFts5) {
+  console.log('Creating FTS5 full-text search index...');
+  const ftsStart = performance.now();
+  db.exec(`
+    CREATE VIRTUAL TABLE packages_fts USING fts5(
+      package_name, owner_name, satker,
+      content='packages', content_rowid='rowid',
+      tokenize='unicode61 remove_diacritics 2'
+    )
+  `);
+  db.exec(`
+    INSERT INTO packages_fts(rowid, package_name, owner_name, satker)
+    SELECT rowid, package_name, owner_name, satker FROM packages
+  `);
+  console.log(`FTS5 index built in ${((performance.now() - ftsStart) / 1000).toFixed(1)}s`);
+} else {
+  console.log('FTS5 index already exists, rebuilding...');
+  const ftsStart = performance.now();
+  db.exec('DELETE FROM packages_fts');
+  db.exec(`
+    INSERT INTO packages_fts(rowid, package_name, owner_name, satker)
+    SELECT rowid, package_name, owner_name, satker FROM packages
+  `);
+  console.log(`FTS5 rebuilt in ${((performance.now() - ftsStart) / 1000).toFixed(1)}s`);
+}
+
+// ── Owner Type Metrics (materialized) ──────────────────────────────────────
+const hasOwnerTypeMetrics = db.prepare("SELECT 1 FROM sqlite_master WHERE type='table' AND name='owner_type_metrics'").get();
+if (!hasOwnerTypeMetrics) {
+  console.log('Creating owner_type_metrics materialized table...');
+  db.exec(`
+    CREATE TABLE owner_type_metrics (
+      owner_type TEXT PRIMARY KEY,
+      total_packages INTEGER NOT NULL,
+      total_priority_packages INTEGER NOT NULL,
+      total_potential_waste REAL NOT NULL,
+      total_budget INTEGER NOT NULL,
+      med_severity_packages INTEGER NOT NULL DEFAULT 0,
+      high_severity_packages INTEGER NOT NULL DEFAULT 0,
+      absurd_severity_packages INTEGER NOT NULL DEFAULT 0
+    )
+  `);
+  db.exec(`
+    INSERT INTO owner_type_metrics
+    SELECT
+      owner_type,
+      COUNT(*),
+      COALESCE(SUM(is_priority), 0),
+      COALESCE(ROUND(SUM(potential_waste), 2), 0),
+      COALESCE(SUM(COALESCE(budget, 0)), 0),
+      COALESCE(SUM(CASE WHEN severity = 'med' THEN 1 ELSE 0 END), 0),
+      COALESCE(SUM(CASE WHEN severity = 'high' THEN 1 ELSE 0 END), 0),
+      COALESCE(SUM(CASE WHEN severity = 'absurd' THEN 1 ELSE 0 END), 0)
+    FROM packages GROUP BY owner_type
+  `);
+  console.log('owner_type_metrics created');
+}
+
+const { app } = await createApp(db);
 const server = app.listen(PORT, () => {
   console.log(`Dashboard backend listening on http://127.0.0.1:${PORT}`);
   console.log(`SQLite database: ${runtimeDbPath}`);

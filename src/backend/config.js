@@ -35,12 +35,15 @@ const AUDIT_DATASET_YEAR = String(process.env.AUDIT_DATASET_YEAR || '2026').trim
 const DEFAULT_REGION_PAGE_SIZE = 25;
 const MAX_REGION_PAGE_SIZE = 100;
 
+const NODE_ENV = process.env.NODE_ENV || 'development';
+
 export {
   ROOT_DIR,
   DATA_DIR,
   DATASET_DIR,
   GEO_ROOT_PATH,
   port as PORT,
+  NODE_ENV,
   CORS_ORIGIN,
   DB_PATH,
   GEOJSON_PATH,

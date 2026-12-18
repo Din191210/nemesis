@@ -19,6 +19,11 @@ services:
       - ./dataset:/app/dataset:Z
       - ./logs:/app/logs:Z
     restart: unless-stopped
+    # inlis-proxy (Caddy) menjangkau nemesis lewat nama "nemesis" di inlis-net.
+    # Tanpa ini, recreate kontainer membuat nemesis.dinarpuspurbalingga.my.id 502.
+    networks:
+      - default
+      - inlis-net
 
   cloudflared:
     image: docker.io/cloudflare/cloudflared:latest

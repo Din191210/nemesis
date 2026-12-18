@@ -3,19 +3,24 @@ credentials-file: /home/nonroot/.cloudflared/38d4a50a-5818-488c-990e-9ca4b7df7b5
 protocol: http2
 
 ingress:
+  # http:// bukan https:// -- cloudflared mengirim SNI "inlis-proxy", bukan
+  # nama domainnya, sehingga site ber-`tls internal` menolak handshake dan
+  # seluruh domain membalas 502. Sama alasannya dengan entri nemesis di bawah.
   - hostname: dinarpus.purbalinggakab.go.id
-    service: https://inlis-proxy:443
-    originRequest:
-      noTLSVerify: true
+    service: http://inlis-proxy:80
   - hostname: dinarpuspurbalingga.my.id
-    service: https://inlis-proxy:443
-    originRequest:
-      noTLSVerify: true
+    service: http://inlis-proxy:80
   # Lewat Caddy, bukan langsung ke nemesis:3000. Jalur langsung melewati
   # security header, kompresi, dan access log yang dipasang di Caddy.
   # http:// bukan https://: cloudflared mengirim SNI "inlis-proxy", sehingga
   # site dengan `tls internal` menolak handshake dengan "tls: internal error".
   - hostname: nemesis.dinarpuspurbalingga.my.id
+    service: http://inlis-proxy:80
+  # pemustaka (dulu perwira): lewat Caddy, yang meneruskan ke container pemustaka:3100
+  # di inlis-net. Nama perwira tetap dilayani untuk tautan dan QR lama.
+  - hostname: pemustaka.dinarpuspurbalingga.my.id
+    service: http://inlis-proxy:80
+  - hostname: perwira.dinarpuspurbalingga.my.id
     service: http://inlis-proxy:80
   # bacacerdas.id belum akan menjawab sampai CNAME-nya dibuat di Cloudflare:
   #   bacacerdas.id -> 38d4a50a-5818-488c-990e-9ca4b7df7b5d.cfargotunnel.com

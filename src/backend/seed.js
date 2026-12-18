@@ -1361,8 +1361,15 @@ function createLocationResolver(lookup, provinceLookup, regionLookup) {
   };
 }
 
+function escapeIdentifier(name) {
+  return `"${String(name).replace(/"/g, '""')}"`;
+}
+
 function createRelationBulkInserter(db, tableName, leftColumn, rightColumn) {
   const statementByChunkSize = new Map();
+  const safeTable = escapeIdentifier(tableName);
+  const safeLeft = escapeIdentifier(leftColumn);
+  const safeRight = escapeIdentifier(rightColumn);
 
   return (pairs) => {
     if (!pairs.length) {
@@ -1378,7 +1385,7 @@ function createRelationBulkInserter(db, tableName, leftColumn, rightColumn) {
       if (!statement) {
         const placeholders = new Array(chunkSize).fill('(?, ?)').join(', ');
         statement = db.prepare(`
-          INSERT INTO ${tableName} (${leftColumn}, ${rightColumn})
+          INSERT INTO ${safeTable} (${safeLeft}, ${safeRight})
           VALUES ${placeholders}
         `);
         statementByChunkSize.set(chunkSize, statement);
@@ -1493,6 +1500,7 @@ function createIndexes(db) {
     CREATE INDEX idx_packages_owner_type ON packages(owner_type);
     CREATE INDEX idx_packages_owner_lookup ON packages(owner_type, owner_name);
     CREATE INDEX idx_packages_severity ON packages(severity);
+    CREATE INDEX idx_packages_severity_priority ON packages(severity, is_priority);
     CREATE INDEX idx_package_regions_region ON package_regions(region_key, package_id);
     CREATE INDEX idx_package_provinces_province ON package_provinces(province_key, package_id);
   `);

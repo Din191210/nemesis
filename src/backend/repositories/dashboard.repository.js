@@ -1,8 +1,32 @@
 export const VALID_OWNER_TYPES = ['kabkota', 'provinsi', 'central', 'other'];
 export const VALID_SEVERITIES = ['low', 'med', 'high', 'absurd'];
 
+export function escapeIdentifier(name) {
+  return `"${String(name).replace(/"/g, '""')}"`;
+}
+
 export function escapeLikePattern(value) {
   return String(value).replace(/[\\%_]/g, (match) => `\\${match}`);
+}
+
+function buildFtsMatchClause(searchTerm) {
+  const tokens = searchTerm
+    .trim()
+    .split(/\s+/)
+    .filter(Boolean)
+    .map((t) => `"${t.replace(/"/g, '""')}"`);
+  if (tokens.length === 0) return null;
+  return tokens.join(' AND ');
+}
+
+function hasFts5(db) {
+  try {
+    return Boolean(
+      db.prepare("SELECT 1 FROM sqlite_master WHERE type='table' AND name='packages_fts'").get()
+    );
+  } catch {
+    return false;
+  }
 }
 
 export function getJsonAsset(db, key, fallback) {
@@ -139,11 +163,19 @@ export function buildPackagesWhereClause(scopeColumn, scopeKey, query, options =
   const params = [scopeKey];
 
   if (query.search) {
-    const searchValue = `%${escapeLikePattern(query.search)}%`;
-    clauses.push(
-      "(packages.package_name LIKE ? ESCAPE '\\' OR packages.owner_name LIKE ? ESCAPE '\\' OR COALESCE(packages.satker, '') LIKE ? ESCAPE '\\')"
-    );
-    params.push(searchValue, searchValue, searchValue);
+    const ftsMatch = buildFtsMatchClause(query.search);
+    if (ftsMatch && options.db && hasFts5(options.db)) {
+      clauses.push(
+        'packages.rowid IN (SELECT rowid FROM packages_fts WHERE packages_fts MATCH ? LIMIT ?)'
+      );
+      params.push(ftsMatch, options.searchLimit || 500);
+    } else {
+      const searchValue = `%${escapeLikePattern(query.search)}%`;
+      clauses.push(
+        "(packages.package_name LIKE ? ESCAPE '\\' OR packages.owner_name LIKE ? ESCAPE '\\' OR COALESCE(packages.satker, '') LIKE ? ESCAPE '\\')"
+      );
+      params.push(searchValue, searchValue, searchValue);
+    }
   }
 
   if (options.forcedOwnerType) {
@@ -169,16 +201,24 @@ export function buildPackagesWhereClause(scopeColumn, scopeKey, query, options =
   };
 }
 
-export function buildOwnerPackagesWhereClause(ownerType, ownerName, query) {
+export function buildOwnerPackagesWhereClause(ownerType, ownerName, query, options = {}) {
   const clauses = ['packages.owner_type = ?', 'packages.owner_name = ?'];
   const params = [ownerType, ownerName];
 
   if (query.search) {
-    const searchValue = `%${escapeLikePattern(query.search)}%`;
-    clauses.push(
-      "(packages.package_name LIKE ? ESCAPE '\\' OR packages.owner_name LIKE ? ESCAPE '\\' OR COALESCE(packages.satker, '') LIKE ? ESCAPE '\\')"
-    );
-    params.push(searchValue, searchValue, searchValue);
+    const ftsMatch = buildFtsMatchClause(query.search);
+    if (ftsMatch && options.db && hasFts5(options.db)) {
+      clauses.push(
+        'packages.rowid IN (SELECT rowid FROM packages_fts WHERE packages_fts MATCH ? LIMIT ?)'
+      );
+      params.push(ftsMatch, options.searchLimit || 500);
+    } else {
+      const searchValue = `%${escapeLikePattern(query.search)}%`;
+      clauses.push(
+        "(packages.package_name LIKE ? ESCAPE '\\' OR packages.owner_name LIKE ? ESCAPE '\\' OR COALESCE(packages.satker, '') LIKE ? ESCAPE '\\')"
+      );
+      params.push(searchValue, searchValue, searchValue);
+    }
   }
 
   if (VALID_SEVERITIES.includes(query.severity)) {
@@ -204,13 +244,14 @@ export function queryPackagesPageRaw(
   normalizedQuery,
   options = {}
 ) {
-  const whereClause = buildPackagesWhereClause(scopeColumn, scopeKey, normalizedQuery, options);
+  const safeTable = escapeIdentifier(scopeTable);
+  const whereClause = buildPackagesWhereClause(scopeColumn, scopeKey, normalizedQuery, { ...options, db });
   const countRow = db
     .prepare(
       `
       SELECT COUNT(*) AS total
-      FROM ${scopeTable}
-      INNER JOIN packages ON packages.id = ${scopeTable}.package_id
+      FROM ${safeTable}
+      INNER JOIN packages ON packages.id = ${safeTable}.package_id
       WHERE ${whereClause.sql}
     `
     )
@@ -246,8 +287,8 @@ export function queryPackagesPageRaw(
         packages.is_priority,
         packages.is_flagged,
         packages.mapped_region_count
-      FROM ${scopeTable}
-      INNER JOIN packages ON packages.id = ${scopeTable}.package_id
+      FROM ${safeTable}
+      INNER JOIN packages ON packages.id = ${safeTable}.package_id
       WHERE ${whereClause.sql}
       ORDER BY
         packages.is_priority DESC,
@@ -270,7 +311,7 @@ export function queryPackagesPageRaw(
 }
 
 export function queryOwnerPackagesPageRaw(db, ownerType, ownerName, normalizedQuery) {
-  const whereClause = buildOwnerPackagesWhereClause(ownerType, ownerName, normalizedQuery);
+  const whereClause = buildOwnerPackagesWhereClause(ownerType, ownerName, normalizedQuery, { db });
   const countRow = db
     .prepare(
       `

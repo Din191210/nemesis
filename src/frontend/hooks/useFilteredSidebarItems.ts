@@ -53,9 +53,9 @@ export function useFilteredSidebarAreas(): { area: RegionRow | ProvinceRow; metr
       return true;
     });
 
-    const searched = search
+    const searched = search.trim()
       ? filtered.filter((area) => {
-          const q = search.toLowerCase();
+          const q = search.trim().toLowerCase();
           const r = area as RegionRow;
           const matchesName =
             area.displayName.toLowerCase().includes(q) ||
@@ -93,9 +93,9 @@ export function useFilteredSidebarOwners(): OwnerRow[] {
   return useMemo(() => {
     if (!data) return [];
 
-    const owners = search
+    const owners = search.trim()
       ? data.ownerLists.central.filter((o) =>
-          o.ownerName.toLowerCase().includes(search.toLowerCase())
+          o.ownerName.toLowerCase().includes(search.trim().toLowerCase())
         )
       : data.ownerLists.central.slice();
 
